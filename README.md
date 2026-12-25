@@ -69,9 +69,19 @@ Public data cannot show whether an intervention works. This map turns the findin
 
 ## 2027 watchlist
 
-`output/watchlist_2027.csv` classifies every 2026 second-half change against the second half of 2025, using the offseason engine fit on 2016–2025. 60 pitchers have a velocity drop classed as real. The largest estimated drops are Reid Detmers (−2.5 mph observed, −1.9 estimated real), Bailey Ober (−2.2 / −1.7), Shane Baz, Casey Mize and Carmen Mlodzinski (about −1.4 each).
+`output/watchlist_2027.csv` classifies every 2026 second-half change against the second half of 2025, using the offseason engine fit on 2016–2025. 60 pitchers have a velocity drop classed as real.
 
-These are flags to check, not diagnoses. Role changes (reliever to starter), pitch-mix changes and injuries were **not** verified player by player.
+**Case check of the velocity list** (`output/watchlist_2027_velocity_checked.csv`, with a public source for each case). I checked the top 12 by estimated real drop, plus three more further down the list: Hunter Greene, Max Fried and Mitch Keller.
+
+| Result of the check | Pitchers |
+|:--|:--|
+| **Injury in 2026** (8) | Bailey Ober (elbow inflammation, flexor strain), Casey Mize (groin, adductor, ankle), Clay Holmes (fractured fibula), Caleb Ferguson (oblique), Tony Santillan (oblique, then hip labral tear), Hunter Greene (UCL surgery in August), Max Fried (elbow bone bruise, twice), Mitch Keller (season-ending arm injury) |
+| **Role change**, which explains part of the drop (2) | Reid Detmers (reliever to starter), Carmen Mlodzinski (rotation and bulk relief) |
+| **No injury reported** (3) | Paul Skenes, Shane Baz, Ryan Walker |
+
+Four more on the list (Griffin Jax, Kyle Leahy, Miles Mikolas, Justin Wrobleski) changed role according to their 2025 and 2026 starts; they were not checked in the news. The other 43 were not checked.
+
+`INTERPRETATION`: in this check, most "real" velocity drops came with a documented injury, which matches the higher disappearance rate of velocity alarms. This was not a systematic test: the pitchers checked were the top of the list, and injuries were found through news searches. Skenes, Baz and Walker are the cases a PD staff would investigate first, because the drop has no public explanation.
 
 ## Method
 
@@ -135,7 +145,7 @@ python -m pytest tests -q
 ## Limitaciones
 - "Desaparecer de la segunda mitad" mezcla lesión, bajada a las menores, banca o menos uso.
 - Los umbrales se fijaron de antemano, sin optimizarlos.
-- La lista 2027 no se verificó jugador por jugador (cambios de rol o lesiones).
+- De la lista de velocidad 2027 revisé 15 pitchers: 8 tuvieron una lesión en 2026, 2 cambiaron de rol y 3 no tienen lesión reportada (Skenes, Baz y Walker). Los demás no se revisaron.
 
 ---
 *Emerson Jimenez · Emerson Performance · https://ejimenezperformance.github.io*
