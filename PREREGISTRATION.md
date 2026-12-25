@@ -67,3 +67,23 @@ The recall of each rule (the share of persisted declines it caught) is reported 
 
 ## Known-answer checks before real data
 Synthetic players: when part of each early change is real, the engine's "real decline" group must persist more than its "fluctuation" group. When early changes are pure noise, K must come out very large and almost nothing should be classed as real decline.
+
+## Addendum (after the synthetic checks, before any real-data fit)
+The synthetic checks found two problems with the design above. Both are fixed for every rule (engine and naive) alike.
+
+1. **Shared baseline fakes persistence.** When the first and second half are both compared with the previous
+   *full season*, they share that season's sampling error. On pure-noise synthetic data this made early changes look
+   persistent (K about 50 times smaller than it should be). **Fix:** each window is compared with the **same window
+   of the previous season**, whose errors are independent:
+   - In-season: d1 = first half *t* − first half *t*−1; outcome d2 = second half *t* − second half *t*−1.
+   - Offseason: d1 = second half *t* − second half *t*−1; outcome d2 = first half *t*+1 − first half *t*−1.
+   This also removes the normal in-season pattern (for example, fastball velocity rises into the summer).
+   Both windows of each comparison, and the baseline season, must meet the minimum n.
+2. **Both windows add noise.** The shrinkage uses the effective sample n = 1 / (1/n_current + 1/n_baseline window),
+   not the current window alone.
+
+The offseason test seasons become *t* = 2022–2025 (outcome in the first half of *t*+1 ≤ 2026), training *t* = 2016–2021.
+The 2027 watchlist uses the offseason engine: second half 2026 vs second half 2025.
+
+Note: H2 compares two different targets (the engine flags an expected persistent change of T/2; the naive rule flags
+a raw drop of T), so it can fail even when the engine is well calibrated. It stays as written and is reported as is.
