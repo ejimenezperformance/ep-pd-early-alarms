@@ -1,0 +1,23 @@
+skill,role,mode,K,n_scored,persist_real_among_naive,persist_fluct,H1_diff,precision_engine,precision_naive,recall_engine,recall_naive,naive_false_alarms_per_season,fluct_recovered_per_season,fluct_persisted_per_season,n_real_among_naive,n_fluct,n_engine,H1_ci,label
+Fastball velocity (mph),pitcher,in_season,94.0,864,0.782,1.0,-0.218,0.725,0.784,0.431,0.33,7.2,0.0,0.2,133,1,189,"[-0.291, -0.148]",NOT TESTABLE (a group has fewer than 20 players)
+Fastball velocity (mph),pitcher,offseason,55.0,729,0.843,,,0.777,0.843,0.413,0.295,4.8,0.0,0.0,121,0,184,"[None, None]",NOT TESTABLE (a group has fewer than 20 players)
+Whiff%,pitcher,in_season,335.0,705,0.551,0.538,0.012,0.55,0.546,0.22,0.333,20.8,7.5,8.8,118,65,120,"[-0.146, 0.17]",NOT CONFIRMED
+Whiff%,pitcher,offseason,375.0,577,0.636,0.516,0.119,0.636,0.592,0.249,0.366,17.2,7.5,8.0,107,62,107,"[-0.038, 0.271]",NOT CONFIRMED
+Chase% induced,pitcher,in_season,958.0,349,0.833,0.354,0.479,0.833,0.407,0.04,0.176,8.0,7.8,4.2,6,48,6,"[0.061, 0.745]",NOT TESTABLE (a group has fewer than 20 players)
+Chase% induced,pitcher,offseason,546.0,295,0.469,0.333,0.135,0.469,0.407,0.152,0.242,8.8,4.5,2.2,32,27,32,"[-0.137, 0.427]",NOT CONFIRMED
+K%,pitcher,in_season,299.0,559,0.621,0.423,0.198,0.621,0.527,0.208,0.335,19.5,11.2,8.2,87,78,87,"[0.047, 0.344]",CONFIRMED
+K%,pitcher,offseason,230.0,454,0.49,0.628,-0.138,0.49,0.532,0.215,0.338,16.2,4.0,6.8,96,43,96,"[-0.316, 0.033]",NOT CONFIRMED
+Hard-hit% allowed,pitcher,in_season,588.0,391,0.6,0.407,0.193,0.6,0.417,0.021,0.274,14.0,13.5,9.2,5,91,5,"[-0.399, 0.636]",NOT TESTABLE (a group has fewer than 20 players)
+Hard-hit% allowed,pitcher,offseason,634.0,321,0.667,0.462,0.205,0.667,0.469,0.014,0.268,10.8,10.5,9.0,3,78,3,"[-0.494, 0.616]",NOT TESTABLE (a group has fewer than 20 players)
+Average exit velocity (mph),batter,in_season,323.0,715,0.517,0.396,0.121,0.517,0.416,0.061,0.293,25.2,21.8,14.2,29,144,29,"[-0.087, 0.339]",NOT CONFIRMED
+Average exit velocity (mph),batter,offseason,658.0,641,,0.528,,,0.528,0.0,0.269,14.8,14.8,16.5,0,125,0,"[None, None]",NOT TESTABLE (a group has fewer than 20 players)
+Hard-hit%,batter,in_season,546.0,715,0.5,0.474,0.026,0.5,0.475,0.004,0.282,20.8,20.5,18.5,2,156,2,"[-0.524, 0.57]",NOT TESTABLE (a group has fewer than 20 players)
+Hard-hit%,batter,offseason,470.0,641,0.0,0.535,-0.535,0.0,0.523,0.0,0.28,15.8,15.0,17.2,3,129,3,"[-0.62, -0.451]",NOT TESTABLE (a group has fewer than 20 players)
+Whiff%,batter,in_season,794.0,873,0.632,0.483,0.149,0.632,0.514,0.079,0.308,22.0,18.5,17.2,38,143,38,"[-0.027, 0.325]",NOT CONFIRMED
+Whiff%,batter,offseason,436.0,790,0.485,0.487,-0.003,0.485,0.486,0.167,0.301,22.5,10.0,9.5,97,78,97,"[-0.152, 0.151]",NOT CONFIRMED
+Chase%,batter,in_season,765.0,652,0.576,0.527,0.048,0.576,0.545,0.153,0.386,20.0,13.0,14.5,66,110,66,"[-0.096, 0.198]",NOT CONFIRMED
+Chase%,batter,offseason,658.0,589,0.562,0.455,0.108,0.562,0.5,0.147,0.31,19.0,12.0,10.0,64,88,64,"[-0.044, 0.261]",NOT CONFIRMED
+K%,batter,in_season,683.0,791,0.889,0.483,0.406,0.889,0.521,0.051,0.32,23.2,22.8,21.2,18,176,18,"[0.215, 0.554]",NOT TESTABLE (a group has fewer than 20 players)
+K%,batter,offseason,404.0,715,0.523,0.427,0.096,0.523,0.448,0.087,0.33,26.8,21.5,16.0,44,150,44,"[-0.075, 0.26]",NOT CONFIRMED
+xwOBA,batter,in_season,994.0,791,0.0,0.414,-0.414,0.0,0.412,0.0,0.267,29.2,29.0,20.5,1,198,1,"[-0.484, -0.345]",NOT TESTABLE (a group has fewer than 20 players)
+xwOBA,batter,offseason,2105.0,715,,0.468,,,0.468,0.0,0.295,26.8,26.8,23.5,0,201,0,"[None, None]",NOT TESTABLE (a group has fewer than 20 players)

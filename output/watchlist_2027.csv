@@ -1,0 +1,575 @@
+player_id,name,role,skill,d1,n_early,c_hat,cls,K
+572233,"Walker, Christian",batter,Average exit velocity (mph),-3.4,95.0,-0.726,fluctuation,348.0
+680776,"Duran, Jarren",batter,Average exit velocity (mph),-3.3,93.0,-0.696,fluctuation,348.0
+677594,"Rodríguez, Julio",batter,Average exit velocity (mph),-3.0,104.0,-0.692,fluctuation,348.0
+680574,"McLain, Matt",batter,Average exit velocity (mph),-4.1,70.0,-0.686,fluctuation,348.0
+660670,"Acuña Jr., Ronald",batter,Average exit velocity (mph),-3.6,79.0,-0.667,fluctuation,348.0
+661388,"Contreras, William",batter,Average exit velocity (mph),-2.7,113.0,-0.66,fluctuation,348.0
+686555,"Collins, Isaac",batter,Average exit velocity (mph),-3.5,80.0,-0.651,fluctuation,348.0
+671056,"Herrera, Iván",batter,Average exit velocity (mph),-2.8,103.0,-0.642,fluctuation,348.0
+694671,"Langford, Wyatt",batter,Average exit velocity (mph),-3.3,84.0,-0.641,fluctuation,348.0
+666182,"Bichette, Bo",batter,Average exit velocity (mph),-2.7,108.0,-0.638,fluctuation,348.0
+677951,"Witt Jr., Bobby",batter,Average exit velocity (mph),-2.7,107.0,-0.636,fluctuation,348.0
+502671,"Goldschmidt, Paul",batter,Average exit velocity (mph),-4.1,59.0,-0.597,fluctuation,348.0
+518692,"Freeman, Freddie",batter,Average exit velocity (mph),-2.5,108.0,-0.594,fluctuation,348.0
+682985,"Greene, Riley",batter,Average exit velocity (mph),-3.1,81.0,-0.586,fluctuation,348.0
+642715,"Adames, Willy",batter,Average exit velocity (mph),-3.6,67.0,-0.579,fluctuation,348.0
+665833,"Cruz, Oneil",batter,Average exit velocity (mph),-4.7,49.0,-0.578,fluctuation,348.0
+608348,"Kelly, Carson",batter,Average exit velocity (mph),-3.1,76.0,-0.557,fluctuation,348.0
+678662,"Tovar, Ezequiel",batter,Average exit velocity (mph),-3.0,79.0,-0.552,fluctuation,348.0
+657757,"Sheets, Gavin",batter,Average exit velocity (mph),-3.5,64.0,-0.545,fluctuation,348.0
+669016,"Marsh, Brandon",batter,Average exit velocity (mph),-2.9,80.0,-0.545,fluctuation,348.0
+647304,"Naylor, Josh",batter,Average exit velocity (mph),-2.2,114.0,-0.544,fluctuation,348.0
+805367,"Meidroth, Chase",batter,Average exit velocity (mph),-2.4,101.0,-0.541,fluctuation,348.0
+650402,"Torres, Gleyber",batter,Average exit velocity (mph),-2.6,89.0,-0.53,fluctuation,348.0
+664023,"Happ, Ian",batter,Average exit velocity (mph),-2.6,89.0,-0.53,fluctuation,348.0
+666176,"Adell, Jo",batter,Average exit velocity (mph),-2.3,97.0,-0.503,fluctuation,348.0
+683002,"Henderson, Gunnar",batter,Average exit velocity (mph),-2.1,108.0,-0.496,fluctuation,348.0
+676609,"Caballero, José",batter,Average exit velocity (mph),-3.6,54.0,-0.482,fluctuation,348.0
+671739,"Harris II, Michael",batter,Average exit velocity (mph),-1.8,126.0,-0.478,fluctuation,348.0
+691176,"Domínguez, Jasson",batter,Average exit velocity (mph),-3.7,51.0,-0.475,fluctuation,348.0
+547180,"Harper, Bryce",batter,Average exit velocity (mph),-2.0,102.0,-0.455,fluctuation,348.0
+608070,"Ramírez, José",batter,Average exit velocity (mph),-1.9,108.0,-0.449,fluctuation,348.0
+575929,"Contreras, Willson",batter,Average exit velocity (mph),-3.0,61.0,-0.447,fluctuation,348.0
+621020,"Swanson, Dansby",batter,Average exit velocity (mph),-2.6,72.0,-0.444,fluctuation,348.0
+680757,"Kwan, Steven",batter,Average exit velocity (mph),-1.6,133.0,-0.443,fluctuation,348.0
+696285,"Young, Jacob",batter,Average exit velocity (mph),-2.7,68.0,-0.439,fluctuation,348.0
+650490,"Díaz, Yandy",batter,Average exit velocity (mph),-1.7,121.0,-0.438,fluctuation,348.0
+691406,"Caminero, Junior",batter,Average exit velocity (mph),-1.7,118.0,-0.431,fluctuation,348.0
+606466,"Marte, Ketel",batter,Average exit velocity (mph),-1.8,106.0,-0.421,fluctuation,348.0
+669707,"Triolo, Jared",batter,Average exit velocity (mph),-2.4,73.0,-0.416,fluctuation,348.0
+673548,"Suzuki, Seiya",batter,Average exit velocity (mph),-1.9,97.0,-0.414,fluctuation,348.0
+607208,"Turner, Trea",batter,Average exit velocity (mph),-1.7,109.0,-0.405,fluctuation,348.0
+665926,"Giménez, Andrés",batter,Average exit velocity (mph),-2.4,64.0,-0.373,fluctuation,348.0
+693304,"Gonzales, Nick",batter,Average exit velocity (mph),-1.5,112.0,-0.366,fluctuation,348.0
+660271,"Ohtani, Shohei",batter,Average exit velocity (mph),-1.8,87.0,-0.361,fluctuation,348.0
+621493,"Ward, Taylor",batter,Average exit velocity (mph),-2.0,76.0,-0.36,fluctuation,348.0
+694192,"Chourio, Jackson",batter,Average exit velocity (mph),-1.7,93.0,-0.359,fluctuation,348.0
+669701,"Smith, Josh",batter,Average exit velocity (mph),-2.5,56.0,-0.348,fluctuation,348.0
+690993,"Keith, Colt",batter,Average exit velocity (mph),-2.2,65.0,-0.345,fluctuation,348.0
+641857,"McMahon, Ryan",batter,Average exit velocity (mph),-2.4,58.0,-0.343,fluctuation,348.0
+680777,"Jeffers, Ryan",batter,Average exit velocity (mph),-1.9,73.0,-0.329,fluctuation,348.0
+696100,"Goodman, Hunter",batter,Average exit velocity (mph),-1.7,83.0,-0.327,fluctuation,348.0
+700250,"Rice, Ben",batter,Average exit velocity (mph),-1.5,96.0,-0.324,fluctuation,348.0
+686217,"Frelick, Sal",batter,Average exit velocity (mph),-2.2,60.0,-0.323,fluctuation,348.0
+679529,"Torkelson, Spencer",batter,Average exit velocity (mph),-1.6,86.0,-0.317,fluctuation,348.0
+664728,"Isbel, Kyle",batter,Average exit velocity (mph),-1.7,59.0,-0.248,fluctuation,348.0
+669242,"Edman, Tommy",batter,Average exit velocity (mph),-1.6,64.0,-0.247,fluctuation,348.0
+595879,"Báez, Javier",batter,Average exit velocity (mph),-1.9,51.0,-0.241,fluctuation,348.0
+694671,"Langford, Wyatt",batter,Chase%,-4.673,317.0,-1.483,fluctuation,683.0
+596146,"Kepler, Max",batter,Chase%,-8.114,152.0,-1.476,fluctuation,683.0
+518692,"Freeman, Freddie",batter,Chase%,-4.627,305.0,-1.429,fluctuation,683.0
+573262,"Yastrzemski, Mike",batter,Chase%,-5.561,232.0,-1.411,fluctuation,683.0
+543807,"Springer, George",batter,Chase%,-5.122,251.0,-1.379,fluctuation,683.0
+643289,"Dubón, Mauricio",batter,Chase%,-5.246,239.0,-1.358,fluctuation,683.0
+700250,"Rice, Ben",batter,Chase%,-4.439,296.0,-1.344,fluctuation,683.0
+575929,"Contreras, Willson",batter,Chase%,-5.57,209.0,-1.307,fluctuation,683.0
+665161,"Peña, Jeremy",batter,Chase%,-5.631,205.0,-1.298,fluctuation,683.0
+665019,"Clemens, Kody",batter,Chase%,-4.737,253.0,-1.28,fluctuation,683.0
+668227,"Arozarena, Randy",batter,Chase%,-3.658,360.0,-1.263,fluctuation,683.0
+663656,"Tucker, Kyle",batter,Chase%,-4.737,246.0,-1.254,fluctuation,683.0
+608324,"Bregman, Alex",batter,Chase%,-4.283,282.0,-1.253,fluctuation,683.0
+682928,"Abrams, CJ",batter,Chase%,-4.094,299.0,-1.247,fluctuation,683.0
+663993,"Lowe, Nathaniel",batter,Chase%,-4.736,243.0,-1.244,fluctuation,683.0
+663757,"Grisham, Trent",batter,Chase%,-4.581,254.0,-1.241,fluctuation,683.0
+693307,"Dingler, Dillon",batter,Chase%,-4.588,251.0,-1.231,fluctuation,683.0
+664023,"Happ, Ian",batter,Chase%,-3.858,312.0,-1.209,fluctuation,683.0
+673548,"Suzuki, Seiya",batter,Chase%,-3.576,345.0,-1.2,fluctuation,683.0
+641680,"Heim, Jonah",batter,Chase%,-5.022,212.0,-1.189,fluctuation,683.0
+665862,"Chisholm Jr., Jazz",batter,Chase%,-4.308,258.0,-1.181,fluctuation,683.0
+680777,"Jeffers, Ryan",batter,Chase%,-4.734,223.0,-1.164,fluctuation,683.0
+641355,"Bellinger, Cody",batter,Chase%,-4.421,237.0,-1.139,fluctuation,683.0
+592626,"Pederson, Joc",batter,Chase%,-5.724,167.0,-1.123,fluctuation,683.0
+665742,"Soto, Juan",batter,Chase%,-4.155,253.0,-1.122,fluctuation,683.0
+521692,"Perez, Salvador",batter,Chase%,-3.478,305.0,-1.074,fluctuation,683.0
+650402,"Torres, Gleyber",batter,Chase%,-3.621,288.0,-1.074,fluctuation,683.0
+677594,"Rodríguez, Julio",batter,Chase%,-3.608,289.0,-1.072,fluctuation,683.0
+702332,"Durbin, Caleb",batter,Chase%,-3.833,263.0,-1.067,fluctuation,683.0
+646240,"Devers, Rafael",batter,Chase%,-3.171,340.0,-1.054,fluctuation,683.0
+682626,"Alvarez, Francisco",batter,Chase%,-4.381,195.0,-0.974,fluctuation,683.0
+606192,"Hernández, Teoscar",batter,Chase%,-3.469,265.0,-0.969,fluctuation,683.0
+672515,"Moreno, Gabriel",batter,Chase%,-4.392,193.0,-0.966,fluctuation,683.0
+686948,"Baldwin, Drake",batter,Chase%,-3.097,301.0,-0.948,fluctuation,683.0
+681082,"Stott, Bryson",batter,Chase%,-3.136,295.0,-0.945,fluctuation,683.0
+669707,"Triolo, Jared",batter,Chase%,-4.373,186.0,-0.934,fluctuation,683.0
+701538,"Merrill, Jackson",batter,Chase%,-3.242,276.0,-0.933,fluctuation,683.0
+680574,"McLain, Matt",batter,Chase%,-3.534,241.0,-0.922,fluctuation,683.0
+680776,"Duran, Jarren",batter,Chase%,-3.189,274.0,-0.912,fluctuation,683.0
+682657,"Martínez, Angel",batter,Chase%,-4.144,187.0,-0.892,fluctuation,683.0
+664034,"France, Ty",batter,Chase%,-3.509,225.0,-0.87,fluctuation,683.0
+543760,"Semien, Marcus",batter,Chase%,-3.645,205.0,-0.843,fluctuation,683.0
+696285,"Young, Jacob",batter,Chase%,-4.056,175.0,-0.827,fluctuation,683.0
+687462,"Horwitz, Spencer",batter,Chase%,-3.255,195.0,-0.722,fluctuation,683.0
+663616,"Larnach, Trevor",batter,Chase%,-3.06,201.0,-0.695,fluctuation,683.0
+671056,"Herrera, Iván",batter,Hard-hit%,-11.064,103.0,-2.255,fluctuation,404.0
+666182,"Bichette, Bo",batter,Hard-hit%,-10.495,108.0,-2.207,fluctuation,404.0
+683737,"Busch, Michael",batter,Hard-hit%,-10.867,102.0,-2.191,fluctuation,404.0
+676391,"Clement, Ernie",batter,Hard-hit%,-9.091,127.0,-2.168,fluctuation,404.0
+518692,"Freeman, Freddie",batter,Hard-hit%,-10.135,108.0,-2.145,fluctuation,404.0
+630105,"Cronenworth, Jake",batter,Hard-hit%,-11.266,95.0,-2.141,fluctuation,404.0
+592518,"Machado, Manny",batter,Hard-hit%,-9.865,112.0,-2.138,fluctuation,404.0
+694671,"Langford, Wyatt",batter,Hard-hit%,-12.378,84.0,-2.128,fluctuation,404.0
+677594,"Rodríguez, Julio",batter,Hard-hit%,-10.16,104.0,-2.086,fluctuation,404.0
+572233,"Walker, Christian",batter,Hard-hit%,-10.808,95.0,-2.05,fluctuation,404.0
+502671,"Goldschmidt, Paul",batter,Hard-hit%,-15.754,59.0,-2.018,fluctuation,404.0
+668930,"Turang, Brice",batter,Hard-hit%,-9.901,102.0,-2.0,fluctuation,404.0
+543807,"Springer, George",batter,Hard-hit%,-10.596,93.0,-1.989,fluctuation,404.0
+621020,"Swanson, Dansby",batter,Hard-hit%,-13.088,72.0,-1.972,fluctuation,404.0
+606466,"Marte, Ketel",batter,Hard-hit%,-9.459,106.0,-1.968,fluctuation,404.0
+693307,"Dingler, Dillon",batter,Hard-hit%,-10.762,86.0,-1.895,fluctuation,404.0
+605137,"Bell, Josh",batter,Hard-hit%,-9.433,98.0,-1.846,fluctuation,404.0
+696285,"Young, Jacob",batter,Hard-hit%,-12.43,68.0,-1.781,fluctuation,404.0
+691406,"Caminero, Junior",batter,Hard-hit%,-7.852,118.0,-1.778,fluctuation,404.0
+664770,"Lukes, Nathan",batter,Hard-hit%,-8.47,105.0,-1.753,fluctuation,404.0
+702332,"Durbin, Caleb",batter,Hard-hit%,-8.082,109.0,-1.722,fluctuation,404.0
+673548,"Suzuki, Seiya",batter,Hard-hit%,-8.889,97.0,-1.719,fluctuation,404.0
+547180,"Harper, Bryce",batter,Hard-hit%,-8.446,102.0,-1.707,fluctuation,404.0
+657757,"Sheets, Gavin",batter,Hard-hit%,-12.084,64.0,-1.656,fluctuation,404.0
+665742,"Soto, Juan",batter,Hard-hit%,-9.745,81.0,-1.627,fluctuation,404.0
+680757,"Kwan, Steven",batter,Hard-hit%,-6.409,133.0,-1.589,fluctuation,404.0
+679529,"Torkelson, Spencer",batter,Hard-hit%,-8.934,86.0,-1.569,fluctuation,404.0
+680574,"McLain, Matt",batter,Hard-hit%,-10.379,70.0,-1.532,fluctuation,404.0
+575929,"Contreras, Willson",batter,Hard-hit%,-11.565,61.0,-1.515,fluctuation,404.0
+647304,"Naylor, Josh",batter,Hard-hit%,-6.681,114.0,-1.473,fluctuation,404.0
+643446,"McNeil, Jeff",batter,Hard-hit%,-7.186,103.0,-1.462,fluctuation,404.0
+687462,"Horwitz, Spencer",batter,Hard-hit%,-9.713,69.0,-1.423,fluctuation,404.0
+645277,"Albies, Ozzie",batter,Hard-hit%,-5.924,122.0,-1.371,fluctuation,404.0
+665833,"Cruz, Oneil",batter,Hard-hit%,-12.446,49.0,-1.341,fluctuation,404.0
+641857,"McMahon, Ryan",batter,Hard-hit%,-10.675,58.0,-1.34,fluctuation,404.0
+668227,"Arozarena, Randy",batter,Hard-hit%,-6.349,108.0,-1.337,fluctuation,404.0
+664023,"Happ, Ian",batter,Hard-hit%,-7.332,89.0,-1.326,fluctuation,404.0
+700250,"Rice, Ben",batter,Hard-hit%,-6.758,96.0,-1.294,fluctuation,404.0
+660670,"Acuña Jr., Ronald",batter,Hard-hit%,-7.74,79.0,-1.269,fluctuation,404.0
+669242,"Edman, Tommy",batter,Hard-hit%,-9.303,64.0,-1.266,fluctuation,404.0
+666176,"Adell, Jo",batter,Hard-hit%,-6.464,97.0,-1.257,fluctuation,404.0
+802415,"Simpson, Chandler",batter,Hard-hit%,-5.118,129.0,-1.236,fluctuation,404.0
+669016,"Marsh, Brandon",batter,Hard-hit%,-7.383,80.0,-1.226,fluctuation,404.0
+650402,"Torres, Gleyber",batter,Hard-hit%,-6.757,89.0,-1.22,fluctuation,404.0
+693304,"Gonzales, Nick",batter,Hard-hit%,-5.556,112.0,-1.209,fluctuation,404.0
+607208,"Turner, Trea",batter,Hard-hit%,-5.623,109.0,-1.195,fluctuation,404.0
+641487,"Crawford, J.P.",batter,Hard-hit%,-6.945,81.0,-1.162,fluctuation,404.0
+624431,"Trevino, Jose",batter,Hard-hit%,-11.284,46.0,-1.157,fluctuation,404.0
+669707,"Triolo, Jared",batter,Hard-hit%,-7.5,73.0,-1.146,fluctuation,404.0
+702616,"Holliday, Jackson",batter,Hard-hit%,-5.774,96.0,-1.106,fluctuation,404.0
+665966,"Narváez, Carlos",batter,Hard-hit%,-10.387,48.0,-1.105,fluctuation,404.0
+682985,"Greene, Riley",batter,Hard-hit%,-6.586,81.0,-1.102,fluctuation,404.0
+521692,"Perez, Salvador",batter,Hard-hit%,-5.07,112.0,-1.1,fluctuation,404.0
+689414,"Hicks, Liam",batter,Hard-hit%,-6.012,90.0,-1.093,fluctuation,404.0
+621493,"Ward, Taylor",batter,Hard-hit%,-6.614,76.0,-1.051,fluctuation,404.0
+605170,"Caratini, Victor",batter,Hard-hit%,-8.511,56.0,-1.043,fluctuation,404.0
+680776,"Duran, Jarren",batter,Hard-hit%,-5.543,93.0,-1.037,fluctuation,404.0
+664728,"Isbel, Kyle",batter,Hard-hit%,-8.064,59.0,-1.033,fluctuation,404.0
+694192,"Chourio, Jackson",batter,Hard-hit%,-5.341,93.0,-1.0,fluctuation,404.0
+660271,"Ohtani, Shohei",batter,Hard-hit%,-5.545,87.0,-0.985,fluctuation,404.0
+676609,"Caballero, José",batter,Hard-hit%,-7.878,54.0,-0.926,fluctuation,404.0
+691176,"Domínguez, Jasson",batter,Hard-hit%,-7.609,51.0,-0.856,fluctuation,404.0
+686555,"Collins, Isaac",batter,Hard-hit%,-5.176,80.0,-0.851,fluctuation,404.0
+665161,"Peña, Jeremy",batter,Hard-hit%,-5.112,79.0,-0.836,fluctuation,404.0
+642715,"Adames, Willy",batter,Hard-hit%,-5.146,67.0,-0.729,fluctuation,404.0
+624424,"Conforto, Michael",batter,Hard-hit%,-5.135,63.0,-0.694,fluctuation,404.0
+605170,"Caratini, Victor",batter,K%,-8.33,82.0,-1.45,fluctuation,389.0
+686611,"Crews, Dylan",batter,K%,-7.147,99.0,-1.447,fluctuation,389.0
+682928,"Abrams, CJ",batter,K%,-4.92,154.0,-1.393,fluctuation,389.0
+683734,"Vaughn, Andrew",batter,K%,-6.289,108.0,-1.364,fluctuation,389.0
+687462,"Horwitz, Spencer",batter,K%,-6.656,99.0,-1.347,fluctuation,389.0
+669065,"Stowers, Kyle",batter,K%,-6.727,96.0,-1.331,fluctuation,389.0
+671056,"Herrera, Iván",batter,K%,-4.549,155.0,-1.298,fluctuation,389.0
+664023,"Happ, Ian",batter,K%,-4.648,146.0,-1.271,fluctuation,389.0
+805367,"Meidroth, Chase",batter,K%,-4.865,137.0,-1.266,fluctuation,389.0
+682663,"Ramírez, Agustín",batter,K%,-6.548,92.0,-1.248,fluctuation,389.0
+686948,"Baldwin, Drake",batter,K%,-4.304,151.0,-1.205,fluctuation,389.0
+669394,"Burger, Jake",batter,K%,-6.374,88.0,-1.174,fluctuation,389.0
+596019,"Lindor, Francisco",batter,K%,-3.597,175.0,-1.115,fluctuation,389.0
+666139,"Lowe, Josh",batter,K%,-4.956,112.0,-1.106,fluctuation,389.0
+691026,"Winn, Masyn",batter,K%,-4.903,111.0,-1.092,fluctuation,389.0
+676609,"Caballero, José",batter,K%,-6.128,84.0,-1.087,fluctuation,389.0
+683002,"Henderson, Gunnar",batter,K%,-3.713,157.0,-1.07,fluctuation,389.0
+650489,"Castro, Willi",batter,K%,-4.925,101.0,-1.019,fluctuation,389.0
+663968,"Mangum, Jake",batter,K%,-4.031,128.0,-1.0,fluctuation,389.0
+686555,"Collins, Isaac",batter,K%,-4.159,122.0,-0.994,fluctuation,389.0
+691016,"Soderstrom, Tyler",batter,K%,-5.637,82.0,-0.983,fluctuation,389.0
+686668,"Doyle, Brenton",batter,K%,-6.227,71.0,-0.964,fluctuation,389.0
+663647,"Hayes, Ke'Bryan",batter,K%,-5.642,79.0,-0.954,fluctuation,389.0
+502671,"Goldschmidt, Paul",batter,K%,-5.177,86.0,-0.939,fluctuation,389.0
+643217,"Benintendi, Andrew",batter,K%,-4.045,113.0,-0.908,fluctuation,389.0
+669364,"Edwards, Xavier",batter,K%,-3.531,134.0,-0.907,fluctuation,389.0
+630105,"Cronenworth, Jake",batter,K%,-3.277,148.0,-0.904,fluctuation,389.0
+664728,"Isbel, Kyle",batter,K%,-5.204,82.0,-0.903,fluctuation,389.0
+665966,"Narváez, Carlos",batter,K%,-5.198,77.0,-0.86,fluctuation,389.0
+665862,"Chisholm Jr., Jazz",batter,K%,-3.444,125.0,-0.838,fluctuation,389.0
+571448,"Arenado, Nolan",batter,K%,-4.891,76.0,-0.801,fluctuation,389.0
+624431,"Trevino, Jose",batter,K%,-5.867,58.0,-0.757,fluctuation,389.0
+596146,"Kepler, Max",batter,K%,-4.209,78.0,-0.701,fluctuation,389.0
+669242,"Edman, Tommy",batter,K%,-3.688,86.0,-0.67,fluctuation,389.0
+805779,"Wilson, Jacob",batter,K%,-4.16,73.0,-0.658,fluctuation,389.0
+620443,"Torrens, Luis",batter,K%,-4.032,62.0,-0.554,fluctuation,389.0
+682928,"Abrams, CJ",batter,Whiff%,-3.936,300.0,-1.5,fluctuation,487.0
+686948,"Baldwin, Drake",batter,Whiff%,-3.889,301.0,-1.485,fluctuation,487.0
+669394,"Burger, Jake",batter,Whiff%,-5.551,175.0,-1.467,fluctuation,487.0
+672356,"Arias, Gabriel",batter,Whiff%,-7.16,123.0,-1.445,fluctuation,487.0
+676609,"Caballero, José",batter,Whiff%,-5.631,165.0,-1.422,fluctuation,487.0
+669065,"Stowers, Kyle",batter,Whiff%,-5.13,187.0,-1.421,fluctuation,487.0
+687401,"Ortiz, Joey",batter,Whiff%,-4.932,192.0,-1.395,fluctuation,487.0
+663968,"Mangum, Jake",batter,Whiff%,-3.86,269.0,-1.374,fluctuation,487.0
+665161,"Peña, Jeremy",batter,Whiff%,-4.555,205.0,-1.35,fluctuation,487.0
+668904,"Lewis, Royce",batter,Whiff%,-3.486,298.0,-1.324,fluctuation,487.0
+681082,"Stott, Bryson",batter,Whiff%,-3.941,237.0,-1.29,fluctuation,487.0
+669701,"Smith, Josh",batter,Whiff%,-5.006,164.0,-1.263,fluctuation,487.0
+607208,"Turner, Trea",batter,Whiff%,-3.383,286.0,-1.251,fluctuation,487.0
+683146,"Baty, Brett",batter,Whiff%,-4.164,201.0,-1.215,fluctuation,487.0
+666139,"Lowe, Josh",batter,Whiff%,-3.367,269.0,-1.197,fluctuation,487.0
+666023,"Fermin, Freddy",batter,Whiff%,-5.332,140.0,-1.192,fluctuation,487.0
+664023,"Happ, Ian",batter,Whiff%,-3.337,268.0,-1.185,fluctuation,487.0
+606192,"Hernández, Teoscar",batter,Whiff%,-3.024,266.0,-1.067,fluctuation,487.0
+805779,"Wilson, Jacob",batter,Whiff%,-5.091,127.0,-1.052,fluctuation,487.0
+671218,"Ramos, Heliot",batter,Whiff%,-3.005,257.0,-1.038,fluctuation,487.0
+605170,"Caratini, Victor",batter,Whiff%,-4.363,138.0,-0.963,fluctuation,487.0
+682626,"Alvarez, Francisco",batter,Whiff%,-3.971,153.0,-0.949,fluctuation,487.0
+596115,"Story, Trevor",batter,Whiff%,-3.97,142.0,-0.898,fluctuation,487.0
+687462,"Horwitz, Spencer",batter,Whiff%,-3.447,170.0,-0.89,fluctuation,487.0
+691016,"Soderstrom, Tyler",batter,Whiff%,-3.68,146.0,-0.849,fluctuation,487.0
+663743,"Fortes, Nick",batter,Whiff%,-4.12,113.0,-0.775,fluctuation,487.0
+700932,"Manzardo, Kyle",batter,Whiff%,-3.715,124.0,-0.755,fluctuation,487.0
+545341,"Grichuk, Randal",batter,Whiff%,-3.175,146.0,-0.734,fluctuation,487.0
+620443,"Torrens, Luis",batter,Whiff%,-3.299,115.0,-0.629,fluctuation,487.0
+543807,"Springer, George",batter,xwOBA,-0.124,129.0,-0.012,fluctuation,1199.0
+666160,"Moniak, Mickey",batter,xwOBA,-0.112,122.0,-0.01,fluctuation,1199.0
+645277,"Albies, Ozzie",batter,xwOBA,-0.074,160.0,-0.009,fluctuation,1199.0
+664023,"Happ, Ian",batter,xwOBA,-0.078,146.0,-0.008,fluctuation,1199.0
+683737,"Busch, Michael",batter,xwOBA,-0.072,157.0,-0.008,fluctuation,1199.0
+693307,"Dingler, Dillon",batter,xwOBA,-0.079,127.0,-0.008,fluctuation,1199.0
+514888,"Altuve, Jose",batter,xwOBA,-0.064,153.0,-0.007,fluctuation,1199.0
+605170,"Caratini, Victor",batter,xwOBA,-0.106,82.0,-0.007,fluctuation,1199.0
+656941,"Schwarber, Kyle",batter,xwOBA,-0.058,171.0,-0.007,fluctuation,1199.0
+660271,"Ohtani, Shohei",batter,xwOBA,-0.06,146.0,-0.007,fluctuation,1199.0
+663757,"Grisham, Trent",batter,xwOBA,-0.071,127.0,-0.007,fluctuation,1199.0
+671056,"Herrera, Iván",batter,xwOBA,-0.063,155.0,-0.007,fluctuation,1199.0
+672695,"Perdomo, Geraldo",batter,xwOBA,-0.053,172.0,-0.007,fluctuation,1199.0
+606466,"Marte, Ketel",batter,xwOBA,-0.061,143.0,-0.006,fluctuation,1199.0
+630105,"Cronenworth, Jake",batter,xwOBA,-0.059,148.0,-0.006,fluctuation,1199.0
+662139,"Varsho, Daulton",batter,xwOBA,-0.081,102.0,-0.006,fluctuation,1199.0
+669016,"Marsh, Brandon",batter,xwOBA,-0.061,120.0,-0.006,fluctuation,1199.0
+677594,"Rodríguez, Julio",batter,xwOBA,-0.05,151.0,-0.006,fluctuation,1199.0
+683734,"Vaughn, Andrew",batter,xwOBA,-0.067,108.0,-0.006,fluctuation,1199.0
+687462,"Horwitz, Spencer",batter,xwOBA,-0.078,99.0,-0.006,fluctuation,1199.0
+596146,"Kepler, Max",batter,xwOBA,-0.082,78.0,-0.005,fluctuation,1199.0
+605137,"Bell, Josh",batter,xwOBA,-0.05,137.0,-0.005,fluctuation,1199.0
+608070,"Ramírez, José",batter,xwOBA,-0.05,137.0,-0.005,fluctuation,1199.0
+665489,"Guerrero Jr., Vladimir",batter,xwOBA,-0.051,145.0,-0.005,fluctuation,1199.0
+665862,"Chisholm Jr., Jazz",batter,xwOBA,-0.048,125.0,-0.005,fluctuation,1199.0
+676391,"Clement, Ernie",batter,xwOBA,-0.044,146.0,-0.005,fluctuation,1199.0
+682998,"Carroll, Corbin",batter,xwOBA,-0.045,160.0,-0.005,fluctuation,1199.0
+686555,"Collins, Isaac",batter,xwOBA,-0.059,122.0,-0.005,fluctuation,1199.0
+596019,"Lindor, Francisco",batter,xwOBA,-0.03,175.0,-0.004,fluctuation,1199.0
+608369,"Seager, Corey",batter,xwOBA,-0.053,108.0,-0.004,fluctuation,1199.0
+621020,"Swanson, Dansby",batter,xwOBA,-0.046,107.0,-0.004,fluctuation,1199.0
+643446,"McNeil, Jeff",batter,xwOBA,-0.041,129.0,-0.004,fluctuation,1199.0
+650490,"Díaz, Yandy",batter,xwOBA,-0.032,159.0,-0.004,fluctuation,1199.0
+657757,"Sheets, Gavin",batter,xwOBA,-0.052,92.0,-0.004,fluctuation,1199.0
+661388,"Contreras, William",batter,xwOBA,-0.034,156.0,-0.004,fluctuation,1199.0
+663728,"Raleigh, Cal",batter,xwOBA,-0.033,156.0,-0.004,fluctuation,1199.0
+669065,"Stowers, Kyle",batter,xwOBA,-0.058,96.0,-0.004,fluctuation,1199.0
+694671,"Langford, Wyatt",batter,xwOBA,-0.04,145.0,-0.004,fluctuation,1199.0
+607043,"Nimmo, Brandon",batter,xwOBA,-0.028,155.0,-0.003,fluctuation,1199.0
+621493,"Ward, Taylor",batter,xwOBA,-0.032,126.0,-0.003,fluctuation,1199.0
+624431,"Trevino, Jose",batter,xwOBA,-0.063,58.0,-0.003,fluctuation,1199.0
+641355,"Bellinger, Cody",batter,xwOBA,-0.036,127.0,-0.003,fluctuation,1199.0
+642715,"Adames, Willy",batter,xwOBA,-0.039,109.0,-0.003,fluctuation,1199.0
+650402,"Torres, Gleyber",batter,xwOBA,-0.031,133.0,-0.003,fluctuation,1199.0
+660670,"Acuña Jr., Ronald",batter,xwOBA,-0.031,124.0,-0.003,fluctuation,1199.0
+666182,"Bichette, Bo",batter,xwOBA,-0.026,140.0,-0.003,fluctuation,1199.0
+669394,"Burger, Jake",batter,xwOBA,-0.039,88.0,-0.003,fluctuation,1199.0
+669701,"Smith, Josh",batter,xwOBA,-0.038,87.0,-0.003,fluctuation,1199.0
+671739,"Harris II, Michael",batter,xwOBA,-0.028,160.0,-0.003,fluctuation,1199.0
+672386,"Kirk, Alejandro",batter,xwOBA,-0.031,119.0,-0.003,fluctuation,1199.0
+680574,"McLain, Matt",batter,xwOBA,-0.034,115.0,-0.003,fluctuation,1199.0
+682626,"Alvarez, Francisco",batter,xwOBA,-0.051,85.0,-0.003,fluctuation,1199.0
+686217,"Frelick, Sal",batter,xwOBA,-0.046,75.0,-0.003,fluctuation,1199.0
+686668,"Doyle, Brenton",batter,xwOBA,-0.052,71.0,-0.003,fluctuation,1199.0
+702332,"Durbin, Caleb",batter,xwOBA,-0.027,144.0,-0.003,fluctuation,1199.0
+543760,"Semien, Marcus",batter,xwOBA,-0.031,104.0,-0.002,fluctuation,1199.0
+545341,"Grichuk, Randal",batter,xwOBA,-0.037,77.0,-0.002,fluctuation,1199.0
+643217,"Benintendi, Andrew",batter,xwOBA,-0.027,113.0,-0.002,fluctuation,1199.0
+664728,"Isbel, Kyle",batter,xwOBA,-0.038,82.0,-0.002,fluctuation,1199.0
+665966,"Narváez, Carlos",batter,xwOBA,-0.036,77.0,-0.002,fluctuation,1199.0
+673357,"Robert Jr., Luis",batter,xwOBA,-0.039,69.0,-0.002,fluctuation,1199.0
+676609,"Caballero, José",batter,xwOBA,-0.034,84.0,-0.002,fluctuation,1199.0
+682663,"Ramírez, Agustín",batter,xwOBA,-0.027,92.0,-0.002,fluctuation,1199.0
+683011,"Volpe, Anthony",batter,xwOBA,-0.036,77.0,-0.002,fluctuation,1199.0
+691016,"Soderstrom, Tyler",batter,xwOBA,-0.039,82.0,-0.002,fluctuation,1199.0
+641927,"Ober, Bailey",pitcher,Chase% induced,-4.797,244.0,-1.228,fluctuation,709.0
+669387,"Mlodzinski, Carmen",pitcher,Chase% induced,-4.188,198.0,-0.913,fluctuation,709.0
+663623,"Irvin, Jake",pitcher,Chase% induced,-3.163,277.0,-0.888,fluctuation,709.0
+579328,"Kikuchi, Yusei",pitcher,Chase% induced,-3.118,211.0,-0.715,fluctuation,709.0
+663903,"Singer, Brady",pitcher,Hard-hit% allowed,-9.43,123.0,-1.035,fluctuation,994.0
+571945,"Mikolas, Miles",pitcher,Hard-hit% allowed,-11.717,83.0,-0.902,fluctuation,994.0
+543135,"Eovaldi, Nathan",pitcher,Hard-hit% allowed,-13.35,72.0,-0.901,fluctuation,994.0
+701542,"Warren, Will",pitcher,Hard-hit% allowed,-7.068,116.0,-0.74,fluctuation,994.0
+547179,"Lorenzen, Michael",pitcher,Hard-hit% allowed,-9.385,82.0,-0.719,fluctuation,994.0
+641927,"Ober, Bailey",pitcher,Hard-hit% allowed,-8.417,92.0,-0.71,fluctuation,994.0
+669387,"Mlodzinski, Carmen",pitcher,Hard-hit% allowed,-9.651,69.0,-0.627,fluctuation,994.0
+666200,"Luzardo, Jesús",pitcher,Hard-hit% allowed,-6.39,100.0,-0.586,fluctuation,994.0
+656550,"Holmes, Grant",pitcher,Hard-hit% allowed,-9.513,60.0,-0.539,fluctuation,994.0
+669358,"Baz, Shane",pitcher,Hard-hit% allowed,-5.067,112.0,-0.513,fluctuation,994.0
+677944,"Cecconi, Slade",pitcher,Hard-hit% allowed,-7.311,75.0,-0.511,fluctuation,994.0
+669461,"Liberatore, Matthew",pitcher,Hard-hit% allowed,-5.013,100.0,-0.46,fluctuation,994.0
+666157,"Lodolo, Nick",pitcher,Hard-hit% allowed,-5.511,85.0,-0.435,fluctuation,994.0
+656794,"Newcomb, Sean",pitcher,Hard-hit% allowed,-8.558,47.0,-0.388,fluctuation,994.0
+676263,"Dreyer, Jack",pitcher,Hard-hit% allowed,-5.333,42.0,-0.217,fluctuation,994.0
+571945,"Mikolas, Miles",pitcher,K%,-5.906,98.0,-1.499,fluctuation,288.0
+670167,"Schreiber, John",pitcher,K%,-8.6,60.0,-1.489,fluctuation,288.0
+645261,"Alcantara, Sandy",pitcher,K%,-3.608,198.0,-1.47,fluctuation,288.0
+667755,"Soriano, José",pitcher,K%,-4.137,157.0,-1.461,fluctuation,288.0
+641793,"Littell, Zack",pitcher,K%,-4.701,123.0,-1.408,fluctuation,288.0
+689147,"Kerkering, Orion",pitcher,K%,-7.431,62.0,-1.312,fluctuation,288.0
+656605,"Keller, Mitch",pitcher,K%,-6.146,77.0,-1.302,fluctuation,288.0
+660825,"Bazardo, Eduard",pitcher,K%,-6.611,70.0,-1.296,fluctuation,288.0
+607067,"Rea, Colin",pitcher,K%,-4.004,131.0,-1.251,fluctuation,288.0
+624133,"Suarez, Ranger",pitcher,K%,-3.641,149.0,-1.243,fluctuation,288.0
+605135,"Bassitt, Chris",pitcher,K%,-3.938,123.0,-1.18,fluctuation,288.0
+694477,"Patrick, Chad",pitcher,K%,-5.776,71.0,-1.147,fluctuation,288.0
+670280,"Bednar, David",pitcher,K%,-6.061,67.0,-1.14,fluctuation,288.0
+808967,"Yamamoto, Yoshinobu",pitcher,K%,-3.025,166.0,-1.105,fluctuation,288.0
+680736,"Wrobleski, Justin",pitcher,K%,-4.795,82.0,-1.064,fluctuation,288.0
+668881,"Greene, Hunter",pitcher,K%,-4.968,73.0,-1.003,fluctuation,288.0
+669372,"Ginn, J.T.",pitcher,K%,-3.353,120.0,-0.985,fluctuation,288.0
+641927,"Ober, Bailey",pitcher,K%,-3.244,123.0,-0.968,fluctuation,288.0
+657612,"Hill, Tim",pitcher,K%,-5.667,59.0,-0.965,fluctuation,288.0
+519242,"Sale, Chris",pitcher,K%,-3.929,93.0,-0.962,fluctuation,288.0
+663947,"Holton, Tyler",pitcher,K%,-4.725,72.0,-0.941,fluctuation,288.0
+672456,"Montero, Keider",pitcher,K%,-3.736,97.0,-0.94,fluctuation,288.0
+622554,"Domínguez, Seranthony",pitcher,K%,-5.142,63.0,-0.928,fluctuation,288.0
+543135,"Eovaldi, Nathan",pitcher,K%,-3.508,103.0,-0.926,fluctuation,288.0
+593974,"Peralta, Wandy",pitcher,K%,-4.507,73.0,-0.911,fluctuation,288.0
+628452,"Iglesias, Raisel",pitcher,K%,-4.702,67.0,-0.885,fluctuation,288.0
+681190,"Vásquez, Randy",pitcher,K%,-3.167,109.0,-0.87,fluctuation,288.0
+687911,"King, Bryan",pitcher,K%,-4.76,64.0,-0.867,fluctuation,288.0
+666808,"Doval, Camilo",pitcher,K%,-4.348,68.0,-0.827,fluctuation,288.0
+657097,"Webb, Jacob",pitcher,K%,-4.701,57.0,-0.776,fluctuation,288.0
+641302,"Alexander, Tyler",pitcher,K%,-3.144,88.0,-0.736,fluctuation,288.0
+641329,"Baker, Bryan",pitcher,K%,-3.883,63.0,-0.695,fluctuation,288.0
+669276,"Lee, Dylan",pitcher,K%,-3.019,63.0,-0.544,fluctuation,288.0
+641793,"Littell, Zack",pitcher,Whiff%,-4.534,232.0,-1.497,fluctuation,470.0
+607067,"Rea, Colin",pitcher,Whiff%,-4.52,233.0,-1.496,fluctuation,470.0
+605488,"Springs, Jeffrey",pitcher,Whiff%,-4.397,240.0,-1.488,fluctuation,470.0
+667755,"Soriano, José",pitcher,Whiff%,-3.934,275.0,-1.451,fluctuation,470.0
+641755,"Kinley, Tyler",pitcher,Whiff%,-7.504,109.0,-1.416,fluctuation,470.0
+668881,"Greene, Hunter",pitcher,Whiff%,-5.664,150.0,-1.371,fluctuation,470.0
+641329,"Baker, Bryan",pitcher,Whiff%,-6.222,132.0,-1.364,fluctuation,470.0
+660853,"De Los Santos, Enyel",pitcher,Whiff%,-5.725,146.0,-1.357,fluctuation,470.0
+641778,"Lauer, Eric",pitcher,Whiff%,-4.352,209.0,-1.341,fluctuation,470.0
+676083,"Junk, Janson",pitcher,Whiff%,-3.602,270.0,-1.314,fluctuation,470.0
+695243,"Miller, Mason",pitcher,Whiff%,-6.022,128.0,-1.289,fluctuation,470.0
+669372,"Ginn, J.T.",pitcher,Whiff%,-4.22,204.0,-1.277,fluctuation,470.0
+663969,"Phillips, Tyler",pitcher,Whiff%,-4.689,158.0,-1.177,fluctuation,470.0
+680736,"Wrobleski, Justin",pitcher,Whiff%,-4.548,161.0,-1.163,fluctuation,470.0
+682243,"Miller, Bryce",pitcher,Whiff%,-3.258,233.0,-1.08,fluctuation,470.0
+656550,"Holmes, Grant",pitcher,Whiff%,-3.918,167.0,-1.028,fluctuation,470.0
+682842,"Uribe, Abner",pitcher,Whiff%,-5.636,102.0,-1.009,fluctuation,470.0
+663738,"Lynch IV, Daniel",pitcher,Whiff%,-4.752,126.0,-1.006,fluctuation,470.0
+622554,"Domínguez, Seranthony",pitcher,Whiff%,-4.711,124.0,-0.984,fluctuation,470.0
+687911,"King, Bryan",pitcher,Whiff%,-4.787,119.0,-0.965,fluctuation,470.0
+605135,"Bassitt, Chris",pitcher,Whiff%,-3.002,217.0,-0.949,fluctuation,470.0
+650556,"Abreu, Bryan",pitcher,Whiff%,-4.232,131.0,-0.924,fluctuation,470.0
+694738,"Roupp, Landen",pitcher,Whiff%,-3.657,156.0,-0.912,fluctuation,470.0
+643377,"Jax, Griffin",pitcher,Whiff%,-3.638,155.0,-0.901,fluctuation,470.0
+663947,"Holton, Tyler",pitcher,Whiff%,-4.229,124.0,-0.882,fluctuation,470.0
+695418,"Lord, Brad",pitcher,Whiff%,-3.09,187.0,-0.88,fluctuation,470.0
+657571,"Ferguson, Caleb",pitcher,Whiff%,-5.189,93.0,-0.856,fluctuation,470.0
+642100,"Speier, Gabe",pitcher,Whiff%,-4.697,104.0,-0.849,fluctuation,470.0
+685126,"Eisert, Brandon",pitcher,Whiff%,-4.209,103.0,-0.758,fluctuation,470.0
+676664,"Sears, JP",pitcher,Whiff%,-3.147,121.0,-0.645,fluctuation,470.0
+668674,"Erceg, Lucas",pitcher,Whiff%,-3.821,90.0,-0.616,fluctuation,470.0
+670167,"Schreiber, John",pitcher,Whiff%,-3.063,110.0,-0.583,fluctuation,470.0
+682254,"Montgomery, Mason",pitcher,Whiff%,-3.276,99.0,-0.571,fluctuation,470.0
+657612,"Hill, Tim",pitcher,Whiff%,-3.153,101.0,-0.557,fluctuation,470.0
+683737,"Busch, Michael",batter,Average exit velocity (mph),-5.0,102.0,-1.134,real decline,348.0
+702332,"Durbin, Caleb",batter,Average exit velocity (mph),-4.1,109.0,-0.98,real decline,348.0
+592518,"Machado, Manny",batter,Average exit velocity (mph),-3.8,112.0,-0.924,real decline,348.0
+693307,"Dingler, Dillon",batter,Average exit velocity (mph),-4.4,86.0,-0.875,real decline,348.0
+665966,"Narváez, Carlos",batter,Average exit velocity (mph),-6.7,48.0,-0.813,real decline,348.0
+802415,"Simpson, Chandler",batter,Average exit velocity (mph),-3.0,129.0,-0.81,real decline,348.0
+676391,"Clement, Ernie",batter,Average exit velocity (mph),-3.0,127.0,-0.8,real decline,348.0
+656941,"Schwarber, Kyle",batter,Average exit velocity (mph),-3.6,95.0,-0.769,real decline,348.0
+676475,"Burleson, Alec",batter,Chase%,-15.544,293.0,-4.663,real decline,683.0
+643446,"McNeil, Jeff",batter,Chase%,-13.916,221.0,-3.404,real decline,683.0
+650490,"Díaz, Yandy",batter,Chase%,-10.565,310.0,-3.3,real decline,683.0
+630105,"Cronenworth, Jake",batter,Chase%,-9.172,305.0,-2.831,real decline,683.0
+665489,"Guerrero Jr., Vladimir",batter,Chase%,-9.531,268.0,-2.685,real decline,683.0
+660670,"Acuña Jr., Ronald",batter,Chase%,-9.409,259.0,-2.59,real decline,683.0
+678882,"Rafaela, Ceddanne",batter,Chase%,-9.462,253.0,-2.556,real decline,683.0
+808982,"Lee, Jung Hoo",batter,Chase%,-9.737,242.0,-2.551,real decline,683.0
+669701,"Smith, Josh",batter,Chase%,-11.784,184.0,-2.504,real decline,683.0
+689414,"Hicks, Liam",batter,Chase%,-9.156,235.0,-2.346,real decline,683.0
+645277,"Albies, Ozzie",batter,Chase%,-6.667,329.0,-2.168,real decline,683.0
+683146,"Baty, Brett",batter,Chase%,-9.55,200.0,-2.164,real decline,683.0
+805367,"Meidroth, Chase",batter,Chase%,-7.707,264.0,-2.149,real decline,683.0
+676391,"Clement, Ernie",batter,Chase%,-7.971,248.0,-2.125,real decline,683.0
+686555,"Collins, Isaac",batter,Chase%,-7.876,246.0,-2.086,real decline,683.0
+656775,"Mullins, Cedric",batter,Chase%,-7.984,237.0,-2.054,real decline,683.0
+608369,"Seager, Corey",batter,Chase%,-8.581,206.0,-1.986,real decline,683.0
+671056,"Herrera, Iván",batter,Chase%,-6.31,310.0,-1.97,real decline,683.0
+687263,"Neto, Zach",batter,Chase%,-5.701,347.0,-1.92,real decline,683.0
+606466,"Marte, Ketel",batter,Chase%,-6.513,273.0,-1.862,real decline,683.0
+660271,"Ohtani, Shohei",batter,Chase%,-6.167,293.0,-1.851,real decline,683.0
+596019,"Lindor, Francisco",batter,Chase%,-5.294,363.0,-1.838,real decline,683.0
+676609,"Caballero, José",batter,Chase%,-8.689,180.0,-1.812,real decline,683.0
+702616,"Holliday, Jackson",batter,Chase%,-6.519,261.0,-1.802,real decline,683.0
+663538,"Hoerner, Nico",batter,Chase%,-6.529,260.0,-1.798,real decline,683.0
+666182,"Bichette, Bo",batter,Chase%,-6.036,287.0,-1.787,real decline,683.0
+607043,"Nimmo, Brandon",batter,Chase%,-5.651,298.0,-1.719,real decline,683.0
+665926,"Giménez, Andrés",batter,Chase%,-8.46,173.0,-1.709,real decline,683.0
+669065,"Stowers, Kyle",batter,Chase%,-7.871,188.0,-1.701,real decline,683.0
+686797,"Lee, Brooks",batter,Chase%,-5.795,282.0,-1.692,real decline,683.0
+666160,"Moniak, Mickey",batter,Chase%,-6.67,224.0,-1.645,real decline,683.0
+668930,"Turang, Brice",batter,Chase%,-5.079,327.0,-1.645,real decline,683.0
+624424,"Conforto, Michael",batter,Chase%,-6.954,202.0,-1.584,real decline,683.0
+643217,"Benintendi, Andrew",batter,Chase%,-6.377,225.0,-1.581,real decline,683.0
+677951,"Witt Jr., Bobby",batter,Chase%,-5.263,285.0,-1.549,real decline,683.0
+572233,"Walker, Christian",batter,Chase%,-5.13,292.0,-1.537,real decline,683.0
+656941,"Schwarber, Kyle",batter,Chase%,-4.178,392.0,-1.523,real decline,683.0
+650489,"Castro, Willi",batter,Chase%,-6.545,205.0,-1.512,real decline,683.0
+656941,"Schwarber, Kyle",batter,Hard-hit%,-15.807,95.0,-2.998,real decline,404.0
+661388,"Contreras, William",batter,Hard-hit%,-12.707,113.0,-2.771,real decline,404.0
+645277,"Albies, Ozzie",batter,K%,-8.057,160.0,-2.347,real decline,389.0
+700250,"Rice, Ben",batter,K%,-8.474,143.0,-2.273,real decline,389.0
+669127,"Langeliers, Shea",batter,K%,-12.572,80.0,-2.149,real decline,389.0
+665161,"Peña, Jeremy",batter,K%,-9.137,114.0,-2.077,real decline,389.0
+671218,"Ramos, Heliot",batter,K%,-7.177,144.0,-1.939,real decline,389.0
+673357,"Robert Jr., Luis",batter,K%,-12.35,69.0,-1.868,real decline,389.0
+676475,"Burleson, Alec",batter,K%,-6.589,148.0,-1.82,real decline,389.0
+682626,"Alvarez, Francisco",batter,K%,-9.82,85.0,-1.764,real decline,389.0
+687401,"Ortiz, Joey",batter,K%,-7.93,108.0,-1.726,real decline,389.0
+666160,"Moniak, Mickey",batter,K%,-7.121,122.0,-1.705,real decline,389.0
+641355,"Bellinger, Cody",batter,K%,-6.767,127.0,-1.667,real decline,389.0
+573262,"Yastrzemski, Mike",batter,K%,-7.665,107.0,-1.652,real decline,389.0
+669701,"Smith, Josh",batter,K%,-8.506,87.0,-1.547,real decline,389.0
+666182,"Bichette, Bo",batter,K%,-5.709,140.0,-1.513,real decline,389.0
+669364,"Edwards, Xavier",batter,Whiff%,-7.818,245.0,-2.614,real decline,487.0
+700250,"Rice, Ben",batter,Whiff%,-7.843,241.0,-2.599,real decline,487.0
+691026,"Winn, Masyn",batter,Whiff%,-7.912,201.0,-2.307,real decline,487.0
+805367,"Meidroth, Chase",batter,Whiff%,-7.124,230.0,-2.287,real decline,487.0
+679529,"Torkelson, Spencer",batter,Whiff%,-6.453,265.0,-2.272,real decline,487.0
+665966,"Narváez, Carlos",batter,Whiff%,-9.187,149.0,-2.155,real decline,487.0
+676475,"Burleson, Alec",batter,Whiff%,-5.5,273.0,-1.976,real decline,487.0
+502671,"Goldschmidt, Paul",batter,Whiff%,-7.598,163.0,-1.908,real decline,487.0
+663647,"Hayes, Ke'Bryan",batter,Whiff%,-8.068,146.0,-1.859,real decline,487.0
+669127,"Langeliers, Shea",batter,Whiff%,-7.235,168.0,-1.858,real decline,487.0
+641355,"Bellinger, Cody",batter,Whiff%,-5.309,238.0,-1.741,real decline,487.0
+573262,"Yastrzemski, Mike",batter,Whiff%,-5.812,196.0,-1.67,real decline,487.0
+664034,"France, Ty",batter,Whiff%,-5.196,228.0,-1.657,real decline,487.0
+702332,"Durbin, Caleb",batter,Whiff%,-4.936,244.0,-1.649,real decline,487.0
+547180,"Harper, Bryce",batter,Whiff%,-4.061,331.0,-1.643,real decline,487.0
+596019,"Lindor, Francisco",batter,Whiff%,-4.054,331.0,-1.642,real decline,487.0
+695734,"Lile, Daylen",batter,Whiff%,-4.394,290.0,-1.641,real decline,487.0
+666160,"Moniak, Mickey",batter,Whiff%,-4.637,255.0,-1.594,real decline,487.0
+608369,"Seager, Corey",batter,Whiff%,-5.303,205.0,-1.571,real decline,487.0
+571448,"Arenado, Nolan",batter,Whiff%,-6.389,150.0,-1.506,real decline,487.0
+693821,"Elder, Bryce",pitcher,Chase% induced,-7.116,260.0,-1.911,real decline,709.0
+666157,"Lodolo, Nick",pitcher,Chase% induced,-6.707,247.0,-1.734,real decline,709.0
+547179,"Lorenzen, Michael",pitcher,Chase% induced,-6.824,232.0,-1.683,real decline,709.0
+672282,"Detmers, Reid",pitcher,Fastball velocity (mph),-2.5,150.0,-1.867,real decline,51.0
+641927,"Ober, Bailey",pitcher,Fastball velocity (mph),-2.2,168.0,-1.688,real decline,51.0
+669358,"Baz, Shane",pitcher,Fastball velocity (mph),-1.7,273.0,-1.432,real decline,51.0
+663554,"Mize, Casey",pitcher,Fastball velocity (mph),-1.7,257.0,-1.419,real decline,51.0
+669387,"Mlodzinski, Carmen",pitcher,Fastball velocity (mph),-1.8,182.0,-1.406,real decline,51.0
+605280,"Holmes, Clay",pitcher,Fastball velocity (mph),-1.6,241.0,-1.321,real decline,51.0
+694973,"Skenes, Paul",pitcher,Fastball velocity (mph),-1.5,367.0,-1.317,real decline,51.0
+657571,"Ferguson, Caleb",pitcher,Fastball velocity (mph),-1.9,112.0,-1.304,real decline,51.0
+663574,"Santillan, Tony",pitcher,Fastball velocity (mph),-1.9,91.0,-1.216,real decline,51.0
+668984,"Legumina, Casey",pitcher,Fastball velocity (mph),-1.6,160.0,-1.214,real decline,51.0
+667755,"Soriano, José",pitcher,Fastball velocity (mph),-1.4,329.0,-1.212,real decline,51.0
+676254,"Walker, Ryan",pitcher,Fastball velocity (mph),-1.7,101.0,-1.13,real decline,51.0
+669093,"Estrada, Jeremiah",pitcher,Fastball velocity (mph),-1.8,83.0,-1.115,real decline,51.0
+656730,"Megill, Trevor",pitcher,Fastball velocity (mph),-1.7,96.0,-1.109,real decline,51.0
+672841,"Vargas, Carlos",pitcher,Fastball velocity (mph),-1.6,102.0,-1.066,real decline,51.0
+668881,"Greene, Hunter",pitcher,Fastball velocity (mph),-1.4,157.0,-1.057,real decline,51.0
+643377,"Jax, Griffin",pitcher,Fastball velocity (mph),-1.5,117.0,-1.044,real decline,51.0
+656302,"Cease, Dylan",pitcher,Fastball velocity (mph),-1.2,334.0,-1.041,real decline,51.0
+489446,"Yates, Kirby",pitcher,Fastball velocity (mph),-1.5,115.0,-1.038,real decline,51.0
+671096,"Abbott, Andrew",pitcher,Fastball velocity (mph),-1.2,295.0,-1.023,real decline,51.0
+669199,"Bachar, Lake",pitcher,Fastball velocity (mph),-1.5,106.0,-1.013,real decline,51.0
+641329,"Baker, Bryan",pitcher,Fastball velocity (mph),-1.3,122.0,-0.916,real decline,51.0
+677960,"Weathers, Ryan",pitcher,Fastball velocity (mph),-1.5,77.0,-0.902,real decline,51.0
+677958,"Rocker, Kumar",pitcher,Fastball velocity (mph),-1.2,141.0,-0.881,real decline,51.0
+663903,"Singer, Brady",pitcher,Fastball velocity (mph),-1.0,366.0,-0.878,real decline,51.0
+608331,"Fried, Max",pitcher,Fastball velocity (mph),-1.1,179.0,-0.856,real decline,51.0
+663436,"Martin, Davis",pitcher,Fastball velocity (mph),-1.0,230.0,-0.818,real decline,51.0
+592773,"Stanek, Ryne",pitcher,Fastball velocity (mph),-1.1,147.0,-0.817,real decline,51.0
+681517,"Leahy, Kyle",pitcher,Fastball velocity (mph),-1.1,146.0,-0.815,real decline,51.0
+547973,"Chapman, Aroldis",pitcher,Fastball velocity (mph),-1.1,144.0,-0.812,real decline,51.0
+656605,"Keller, Mitch",pitcher,Fastball velocity (mph),-1.1,143.0,-0.812,real decline,51.0
+554430,"Wheeler, Zack",pitcher,Fastball velocity (mph),-0.9,259.0,-0.752,real decline,51.0
+641941,"Pagán, Emilio",pitcher,Fastball velocity (mph),-1.0,152.0,-0.749,real decline,51.0
+805673,"Matthews, Zebby",pitcher,Fastball velocity (mph),-0.9,246.0,-0.746,real decline,51.0
+660853,"De Los Santos, Enyel",pitcher,Fastball velocity (mph),-1.0,132.0,-0.722,real decline,51.0
+676617,"O'Brien, Riley",pitcher,Fastball velocity (mph),-1.0,131.0,-0.72,real decline,51.0
+694037,"Palencia, Daniel",pitcher,Fastball velocity (mph),-1.1,90.0,-0.703,real decline,51.0
+700669,"Graceffo, Gordon",pitcher,Fastball velocity (mph),-1.0,119.0,-0.701,real decline,51.0
+592662,"Ray, Robbie",pitcher,Fastball velocity (mph),-0.8,318.0,-0.689,real decline,51.0
+571945,"Mikolas, Miles",pitcher,Fastball velocity (mph),-0.9,156.0,-0.678,real decline,51.0
+656986,"Sousa, Bennett",pitcher,Fastball velocity (mph),-1.2,66.0,-0.676,real decline,51.0
+623474,"Herget, Jimmy",pitcher,Fastball velocity (mph),-1.0,99.0,-0.66,real decline,51.0
+668678,"Gallen, Zac",pitcher,Fastball velocity (mph),-1.0,97.0,-0.655,real decline,51.0
+650556,"Abreu, Bryan",pitcher,Fastball velocity (mph),-0.9,130.0,-0.646,real decline,51.0
+656271,"Burke, Brock",pitcher,Fastball velocity (mph),-0.9,127.0,-0.642,real decline,51.0
+669276,"Lee, Dylan",pitcher,Fastball velocity (mph),-1.0,88.0,-0.632,real decline,51.0
+669373,"Skubal, Tarik",pitcher,Fastball velocity (mph),-0.7,362.0,-0.613,real decline,51.0
+628452,"Iglesias, Raisel",pitcher,Fastball velocity (mph),-0.8,154.0,-0.601,real decline,51.0
+664285,"Valdez, Framber",pitcher,Fastball velocity (mph),-0.7,298.0,-0.598,real decline,51.0
+676440,"Bibee, Tanner",pitcher,Fastball velocity (mph),-0.7,297.0,-0.597,real decline,51.0
+592779,"Stewart, Brock",pitcher,Fastball velocity (mph),-1.0,74.0,-0.592,real decline,51.0
+664076,"Cleavinger, Garrett",pitcher,Fastball velocity (mph),-0.9,89.0,-0.572,real decline,51.0
+670280,"Bednar, David",pitcher,Fastball velocity (mph),-0.8,111.0,-0.548,real decline,51.0
+621381,"Strahm, Matt",pitcher,Fastball velocity (mph),-0.9,79.0,-0.547,real decline,51.0
+676477,"Whitlock, Garrett",pitcher,Fastball velocity (mph),-0.8,104.0,-0.536,real decline,51.0
+680736,"Wrobleski, Justin",pitcher,Fastball velocity (mph),-0.7,166.0,-0.536,real decline,51.0
+592332,"Gausman, Kevin",pitcher,Fastball velocity (mph),-0.6,364.0,-0.526,real decline,51.0
+689147,"Kerkering, Orion",pitcher,Fastball velocity (mph),-0.7,145.0,-0.518,real decline,51.0
+665152,"Kremer, Dean",pitcher,Fastball velocity (mph),-0.6,274.0,-0.506,real decline,51.0
+693821,"Elder, Bryce",pitcher,Fastball velocity (mph),-0.6,267.0,-0.504,real decline,51.0
+642547,"Peralta, Freddy",pitcher,K%,-10.755,167.0,-3.947,real decline,288.0
+666157,"Lodolo, Nick",pitcher,K%,-13.02,125.0,-3.934,real decline,288.0
+547179,"Lorenzen, Michael",pitcher,K%,-13.474,113.0,-3.803,real decline,288.0
+669923,"Kirby, George",pitcher,K%,-9.061,164.0,-3.286,real decline,288.0
+663903,"Singer, Brady",pitcher,K%,-8.531,180.0,-3.282,real decline,288.0
+663554,"Mize, Casey",pitcher,K%,-9.144,149.0,-3.118,real decline,288.0
+623474,"Herget, Jimmy",pitcher,K%,-14.283,80.0,-3.097,real decline,288.0
+622491,"Castillo, Luis",pitcher,K%,-9.141,145.0,-3.057,real decline,288.0
+669387,"Mlodzinski, Carmen",pitcher,K%,-11.676,101.0,-3.027,real decline,288.0
+694973,"Skenes, Paul",pitcher,K%,-7.347,166.0,-2.683,real decline,288.0
+669358,"Baz, Shane",pitcher,K%,-7.108,167.0,-2.607,real decline,288.0
+641755,"Kinley, Tyler",pitcher,K%,-12.136,61.0,-2.126,real decline,288.0
+657277,"Webb, Logan",pitcher,K%,-5.664,173.0,-2.124,real decline,288.0
+693433,"Woo, Bryan",pitcher,K%,-5.735,160.0,-2.051,real decline,288.0
+543243,"Gray, Sonny",pitcher,K%,-5.068,181.0,-1.953,real decline,288.0
+571510,"Boyd, Matthew",pitcher,K%,-4.838,181.0,-1.867,real decline,288.0
+656794,"Newcomb, Sean",pitcher,K%,-8.911,73.0,-1.81,real decline,288.0
+664285,"Valdez, Framber",pitcher,K%,-4.754,176.0,-1.802,real decline,288.0
+675848,"Mejia, Juan",pitcher,K%,-8.545,75.0,-1.775,real decline,288.0
+694738,"Roupp, Landen",pitcher,K%,-7.99,82.0,-1.773,real decline,288.0
+657746,"Ryan, Joe",pitcher,K%,-5.613,130.0,-1.747,real decline,288.0
+663436,"Martin, Davis",pitcher,K%,-5.712,126.0,-1.74,real decline,288.0
+641778,"Lauer, Eric",pitcher,K%,-6.499,99.0,-1.666,real decline,288.0
+605488,"Springs, Jeffrey",pitcher,K%,-5.155,132.0,-1.619,real decline,288.0
+682052,"Lopez, Jacob",pitcher,K%,-5.508,119.0,-1.607,real decline,288.0
+676440,"Bibee, Tanner",pitcher,K%,-4.065,184.0,-1.587,real decline,288.0
+678606,"Ferrer, José A.",pitcher,K%,-8.096,69.0,-1.569,real decline,288.0
+666157,"Lodolo, Nick",pitcher,Whiff%,-11.98,229.0,-3.924,real decline,470.0
+547179,"Lorenzen, Michael",pitcher,Whiff%,-10.911,203.0,-3.29,real decline,470.0
+675848,"Mejia, Juan",pitcher,Whiff%,-13.474,138.0,-3.066,real decline,470.0
+664285,"Valdez, Framber",pitcher,Whiff%,-6.55,300.0,-2.554,real decline,470.0
+669358,"Baz, Shane",pitcher,Whiff%,-5.882,313.0,-2.352,real decline,470.0
+678606,"Ferrer, José A.",pitcher,Whiff%,-10.706,128.0,-2.291,real decline,470.0
+669923,"Kirby, George",pitcher,Whiff%,-5.601,316.0,-2.251,real decline,470.0
+642547,"Peralta, Freddy",pitcher,Whiff%,-5.341,339.0,-2.24,real decline,470.0
+805673,"Matthews, Zebby",pitcher,Whiff%,-5.676,284.0,-2.139,real decline,470.0
+663554,"Mize, Casey",pitcher,Whiff%,-5.672,274.0,-2.089,real decline,470.0
+543243,"Gray, Sonny",pitcher,Whiff%,-5.264,301.0,-2.056,real decline,470.0
+571510,"Boyd, Matthew",pitcher,Whiff%,-4.939,335.0,-2.055,real decline,470.0
+623474,"Herget, Jimmy",pitcher,Whiff%,-8.098,142.0,-1.876,real decline,470.0
+669387,"Mlodzinski, Carmen",pitcher,Whiff%,-6.443,181.0,-1.795,real decline,470.0
+624133,"Suarez, Ranger",pitcher,Whiff%,-4.472,262.0,-1.602,real decline,470.0
+693821,"Elder, Bryce",pitcher,Whiff%,-4.742,233.0,-1.572,real decline,470.0
+664076,"Cleavinger, Garrett",pitcher,Whiff%,-9.127,97.0,-1.56,real decline,470.0
+663436,"Martin, Davis",pitcher,Whiff%,-4.643,234.0,-1.544,real decline,470.0

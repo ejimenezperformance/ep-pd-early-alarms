@@ -1,0 +1,816 @@
+{
+ "fb_velo": {
+  "label": "Fastball velocity (mph)",
+  "role": "pitcher",
+  "T": 1.0,
+  "in_season": {
+   "K": 94.0,
+   "n_scored": 864,
+   "n_vanished": 201,
+   "persist_real_among_naive": 0.782,
+   "persist_fluct": 1.0,
+   "precision_engine": 0.725,
+   "precision_naive": 0.784,
+   "recall_engine": 0.431,
+   "recall_naive": 0.33,
+   "H1_diff": -0.218,
+   "H2_diff": -0.059,
+   "H1_ci": [
+    -0.291,
+    -0.148
+   ],
+   "H2_ci": [
+    -0.104,
+    -0.015
+   ],
+   "n_real_among_naive": 133,
+   "n_fluct": 1,
+   "n_engine": 189,
+   "primary_label": "NOT TESTABLE (a group has fewer than 20 players)",
+   "H2_label": "NOT CONFIRMED",
+   "naive_alarms_per_season": 33.5,
+   "naive_false_alarms_per_season": 7.2,
+   "fluct_recovered_per_season": 0.0,
+   "fluct_persisted_per_season": 0.2,
+   "vanish_rate": {
+    "real decline": 0.206,
+    "fluctuation": 0.857,
+    "no alarm": 0.178
+   }
+  },
+  "offseason": {
+   "K": 55.0,
+   "n_scored": 729,
+   "n_vanished": 232,
+   "persist_real_among_naive": 0.843,
+   "persist_fluct": null,
+   "precision_engine": 0.777,
+   "precision_naive": 0.843,
+   "recall_engine": 0.413,
+   "recall_naive": 0.295,
+   "H1_diff": null,
+   "H2_diff": -0.066,
+   "H1_ci": [
+    null,
+    null
+   ],
+   "H2_ci": [
+    -0.118,
+    -0.02
+   ],
+   "n_real_among_naive": 121,
+   "n_fluct": 0,
+   "n_engine": 184,
+   "primary_label": "NOT TESTABLE (a group has fewer than 20 players)",
+   "naive_alarms_per_season": 30.2,
+   "naive_false_alarms_per_season": 4.8,
+   "fluct_recovered_per_season": 0.0,
+   "fluct_persisted_per_season": 0.0,
+   "vanish_rate": {
+    "real decline": 0.319,
+    "fluctuation": null,
+    "no alarm": 0.211
+   }
+  }
+ },
+ "p_whiff": {
+  "label": "Whiff%",
+  "role": "pitcher",
+  "T": 3.0,
+  "in_season": {
+   "K": 335.0,
+   "n_scored": 705,
+   "n_vanished": 176,
+   "persist_real_among_naive": 0.551,
+   "persist_fluct": 0.538,
+   "precision_engine": 0.55,
+   "precision_naive": 0.546,
+   "recall_engine": 0.22,
+   "recall_naive": 0.333,
+   "H1_diff": 0.012,
+   "H2_diff": 0.004,
+   "H1_ci": [
+    -0.146,
+    0.17
+   ],
+   "H2_ci": [
+    -0.052,
+    0.063
+   ],
+   "n_real_among_naive": 118,
+   "n_fluct": 65,
+   "n_engine": 120,
+   "primary_label": "NOT CONFIRMED",
+   "H2_label": "NOT CONFIRMED",
+   "naive_alarms_per_season": 45.8,
+   "naive_false_alarms_per_season": 20.8,
+   "fluct_recovered_per_season": 7.5,
+   "fluct_persisted_per_season": 8.8,
+   "vanish_rate": {
+    "real decline": 0.161,
+    "fluctuation": 0.253,
+    "no alarm": 0.201
+   }
+  },
+  "offseason": {
+   "K": 375.0,
+   "n_scored": 577,
+   "n_vanished": 213,
+   "persist_real_among_naive": 0.636,
+   "persist_fluct": 0.516,
+   "precision_engine": 0.636,
+   "precision_naive": 0.592,
+   "recall_engine": 0.249,
+   "recall_naive": 0.366,
+   "H1_diff": 0.119,
+   "H2_diff": 0.044,
+   "H1_ci": [
+    -0.038,
+    0.271
+   ],
+   "H2_ci": [
+    -0.014,
+    0.098
+   ],
+   "n_real_among_naive": 107,
+   "n_fluct": 62,
+   "n_engine": 107,
+   "primary_label": "NOT CONFIRMED",
+   "naive_alarms_per_season": 42.2,
+   "naive_false_alarms_per_season": 17.2,
+   "fluct_recovered_per_season": 7.5,
+   "fluct_persisted_per_season": 8.0,
+   "vanish_rate": {
+    "real decline": 0.291,
+    "fluctuation": 0.303,
+    "no alarm": 0.258
+   }
+  }
+ },
+ "p_chase": {
+  "label": "Chase% induced",
+  "role": "pitcher",
+  "T": 3.0,
+  "in_season": {
+   "K": 958.0,
+   "n_scored": 349,
+   "n_vanished": 98,
+   "persist_real_among_naive": 0.833,
+   "persist_fluct": 0.354,
+   "precision_engine": 0.833,
+   "precision_naive": 0.407,
+   "recall_engine": 0.04,
+   "recall_naive": 0.176,
+   "H1_diff": 0.479,
+   "H2_diff": 0.426,
+   "H1_ci": [
+    0.061,
+    0.745
+   ],
+   "H2_ci": [
+    0.056,
+    0.683
+   ],
+   "n_real_among_naive": 6,
+   "n_fluct": 48,
+   "n_engine": 6,
+   "primary_label": "NOT TESTABLE (a group has fewer than 20 players)",
+   "H2_label": "CONFIRMED",
+   "naive_alarms_per_season": 13.5,
+   "naive_false_alarms_per_season": 8.0,
+   "fluct_recovered_per_season": 7.8,
+   "fluct_persisted_per_season": 4.2,
+   "vanish_rate": {
+    "real decline": 0.25,
+    "fluctuation": 0.377,
+    "no alarm": 0.185
+   }
+  },
+  "offseason": {
+   "K": 546.0,
+   "n_scored": 295,
+   "n_vanished": 114,
+   "persist_real_among_naive": 0.469,
+   "persist_fluct": 0.333,
+   "precision_engine": 0.469,
+   "precision_naive": 0.407,
+   "recall_engine": 0.152,
+   "recall_naive": 0.242,
+   "H1_diff": 0.135,
+   "H2_diff": 0.062,
+   "H1_ci": [
+    -0.137,
+    0.427
+   ],
+   "H2_ci": [
+    -0.068,
+    0.197
+   ],
+   "n_real_among_naive": 32,
+   "n_fluct": 27,
+   "n_engine": 32,
+   "primary_label": "NOT CONFIRMED",
+   "naive_alarms_per_season": 14.8,
+   "naive_false_alarms_per_season": 8.8,
+   "fluct_recovered_per_season": 4.5,
+   "fluct_persisted_per_season": 2.2,
+   "vanish_rate": {
+    "real decline": 0.238,
+    "fluctuation": 0.426,
+    "no alarm": 0.263
+   }
+  }
+ },
+ "p_k": {
+  "label": "K%",
+  "role": "pitcher",
+  "T": 3.0,
+  "in_season": {
+   "K": 299.0,
+   "n_scored": 559,
+   "n_vanished": 144,
+   "persist_real_among_naive": 0.621,
+   "persist_fluct": 0.423,
+   "precision_engine": 0.621,
+   "precision_naive": 0.527,
+   "recall_engine": 0.208,
+   "recall_naive": 0.335,
+   "H1_diff": 0.198,
+   "H2_diff": 0.093,
+   "H1_ci": [
+    0.047,
+    0.344
+   ],
+   "H2_ci": [
+    0.022,
+    0.166
+   ],
+   "n_real_among_naive": 87,
+   "n_fluct": 78,
+   "n_engine": 87,
+   "primary_label": "CONFIRMED",
+   "H2_label": "NOT CONFIRMED",
+   "naive_alarms_per_season": 41.2,
+   "naive_false_alarms_per_season": 19.5,
+   "fluct_recovered_per_season": 11.2,
+   "fluct_persisted_per_season": 8.2,
+   "vanish_rate": {
+    "real decline": 0.209,
+    "fluctuation": 0.304,
+    "no alarm": 0.181
+   }
+  },
+  "offseason": {
+   "K": 230.0,
+   "n_scored": 454,
+   "n_vanished": 177,
+   "persist_real_among_naive": 0.49,
+   "persist_fluct": 0.628,
+   "precision_engine": 0.49,
+   "precision_naive": 0.532,
+   "recall_engine": 0.215,
+   "recall_naive": 0.338,
+   "H1_diff": -0.138,
+   "H2_diff": -0.043,
+   "H1_ci": [
+    -0.316,
+    0.033
+   ],
+   "H2_ci": [
+    -0.099,
+    0.01
+   ],
+   "n_real_among_naive": 96,
+   "n_fluct": 43,
+   "n_engine": 96,
+   "primary_label": "NOT CONFIRMED",
+   "naive_alarms_per_season": 34.8,
+   "naive_false_alarms_per_season": 16.2,
+   "fluct_recovered_per_season": 4.0,
+   "fluct_persisted_per_season": 6.8,
+   "vanish_rate": {
+    "real decline": 0.338,
+    "fluctuation": 0.328,
+    "no alarm": 0.254
+   }
+  }
+ },
+ "p_hardhit": {
+  "label": "Hard-hit% allowed",
+  "role": "pitcher",
+  "T": 4.0,
+  "in_season": {
+   "K": 588.0,
+   "n_scored": 391,
+   "n_vanished": 95,
+   "persist_real_among_naive": 0.6,
+   "persist_fluct": 0.407,
+   "precision_engine": 0.6,
+   "precision_naive": 0.417,
+   "recall_engine": 0.021,
+   "recall_naive": 0.274,
+   "H1_diff": 0.193,
+   "H2_diff": 0.183,
+   "H1_ci": [
+    -0.399,
+    0.636
+   ],
+   "H2_ci": [
+    -0.394,
+    0.613
+   ],
+   "n_real_among_naive": 5,
+   "n_fluct": 91,
+   "n_engine": 5,
+   "primary_label": "NOT TESTABLE (a group has fewer than 20 players)",
+   "H2_label": "NOT CONFIRMED",
+   "naive_alarms_per_season": 24.0,
+   "naive_false_alarms_per_season": 14.0,
+   "fluct_recovered_per_season": 13.5,
+   "fluct_persisted_per_season": 9.2,
+   "vanish_rate": {
+    "real decline": 0.0,
+    "fluctuation": 0.195,
+    "no alarm": 0.198
+   }
+  },
+  "offseason": {
+   "K": 634.0,
+   "n_scored": 321,
+   "n_vanished": 126,
+   "persist_real_among_naive": 0.667,
+   "persist_fluct": 0.462,
+   "precision_engine": 0.667,
+   "precision_naive": 0.469,
+   "recall_engine": 0.014,
+   "recall_naive": 0.268,
+   "H1_diff": 0.205,
+   "H2_diff": 0.198,
+   "H1_ci": [
+    -0.494,
+    0.616
+   ],
+   "H2_ci": [
+    -0.482,
+    0.595
+   ],
+   "n_real_among_naive": 3,
+   "n_fluct": 78,
+   "n_engine": 3,
+   "primary_label": "NOT TESTABLE (a group has fewer than 20 players)",
+   "naive_alarms_per_season": 20.2,
+   "naive_false_alarms_per_season": 10.8,
+   "fluct_recovered_per_season": 10.5,
+   "fluct_persisted_per_season": 9.0,
+   "vanish_rate": {
+    "real decline": 0.0,
+    "fluctuation": 0.371,
+    "no alarm": 0.25
+   }
+  }
+ },
+ "h_ev": {
+  "label": "Average exit velocity (mph)",
+  "role": "batter",
+  "T": 1.5,
+  "in_season": {
+   "K": 323.0,
+   "n_scored": 715,
+   "n_vanished": 140,
+   "persist_real_among_naive": 0.517,
+   "persist_fluct": 0.396,
+   "precision_engine": 0.517,
+   "precision_naive": 0.416,
+   "recall_engine": 0.061,
+   "recall_naive": 0.293,
+   "H1_diff": 0.121,
+   "H2_diff": 0.101,
+   "H1_ci": [
+    -0.087,
+    0.339
+   ],
+   "H2_ci": [
+    -0.072,
+    0.283
+   ],
+   "n_real_among_naive": 29,
+   "n_fluct": 144,
+   "n_engine": 29,
+   "primary_label": "NOT CONFIRMED",
+   "H2_label": "NOT CONFIRMED",
+   "naive_alarms_per_season": 43.2,
+   "naive_false_alarms_per_season": 25.2,
+   "fluct_recovered_per_season": 21.8,
+   "fluct_persisted_per_season": 14.2,
+   "vanish_rate": {
+    "real decline": 0.237,
+    "fluctuation": 0.204,
+    "no alarm": 0.148
+   }
+  },
+  "offseason": {
+   "K": 658.0,
+   "n_scored": 641,
+   "n_vanished": 120,
+   "persist_real_among_naive": null,
+   "persist_fluct": 0.528,
+   "precision_engine": null,
+   "precision_naive": 0.528,
+   "recall_engine": 0.0,
+   "recall_naive": 0.269,
+   "H1_diff": null,
+   "H2_diff": null,
+   "H1_ci": [
+    null,
+    null
+   ],
+   "H2_ci": [
+    null,
+    null
+   ],
+   "n_real_among_naive": 0,
+   "n_fluct": 125,
+   "n_engine": 0,
+   "primary_label": "NOT TESTABLE (a group has fewer than 20 players)",
+   "naive_alarms_per_season": 31.2,
+   "naive_false_alarms_per_season": 14.8,
+   "fluct_recovered_per_season": 14.8,
+   "fluct_persisted_per_season": 16.5,
+   "vanish_rate": {
+    "real decline": null,
+    "fluctuation": 0.242,
+    "no alarm": 0.134
+   }
+  }
+ },
+ "h_hardhit": {
+  "label": "Hard-hit%",
+  "role": "batter",
+  "T": 5.0,
+  "in_season": {
+   "K": 546.0,
+   "n_scored": 715,
+   "n_vanished": 140,
+   "persist_real_among_naive": 0.5,
+   "persist_fluct": 0.474,
+   "precision_engine": 0.5,
+   "precision_naive": 0.475,
+   "recall_engine": 0.004,
+   "recall_naive": 0.282,
+   "H1_diff": 0.026,
+   "H2_diff": 0.025,
+   "H1_ci": [
+    -0.524,
+    0.57
+   ],
+   "H2_ci": [
+    -0.519,
+    0.565
+   ],
+   "n_real_among_naive": 2,
+   "n_fluct": 156,
+   "n_engine": 2,
+   "primary_label": "NOT TESTABLE (a group has fewer than 20 players)",
+   "H2_label": "NOT CONFIRMED",
+   "naive_alarms_per_season": 39.5,
+   "naive_false_alarms_per_season": 20.8,
+   "fluct_recovered_per_season": 20.5,
+   "fluct_persisted_per_season": 18.5,
+   "vanish_rate": {
+    "real decline": 0.0,
+    "fluctuation": 0.212,
+    "no alarm": 0.15
+   }
+  },
+  "offseason": {
+   "K": 470.0,
+   "n_scored": 641,
+   "n_vanished": 120,
+   "persist_real_among_naive": 0.0,
+   "persist_fluct": 0.535,
+   "precision_engine": 0.0,
+   "precision_naive": 0.523,
+   "recall_engine": 0.0,
+   "recall_naive": 0.28,
+   "H1_diff": -0.535,
+   "H2_diff": -0.523,
+   "H1_ci": [
+    -0.62,
+    -0.451
+   ],
+   "H2_ci": [
+    -0.603,
+    -0.439
+   ],
+   "n_real_among_naive": 3,
+   "n_fluct": 129,
+   "n_engine": 3,
+   "primary_label": "NOT TESTABLE (a group has fewer than 20 players)",
+   "naive_alarms_per_season": 33.0,
+   "naive_false_alarms_per_season": 15.8,
+   "fluct_recovered_per_season": 15.0,
+   "fluct_persisted_per_season": 17.2,
+   "vanish_rate": {
+    "real decline": 0.0,
+    "fluctuation": 0.178,
+    "no alarm": 0.153
+   }
+  }
+ },
+ "h_whiff": {
+  "label": "Whiff%",
+  "role": "batter",
+  "T": 3.0,
+  "in_season": {
+   "K": 794.0,
+   "n_scored": 873,
+   "n_vanished": 146,
+   "persist_real_among_naive": 0.632,
+   "persist_fluct": 0.483,
+   "precision_engine": 0.632,
+   "precision_naive": 0.514,
+   "recall_engine": 0.079,
+   "recall_naive": 0.308,
+   "H1_diff": 0.149,
+   "H2_diff": 0.118,
+   "H1_ci": [
+    -0.027,
+    0.325
+   ],
+   "H2_ci": [
+    -0.023,
+    0.254
+   ],
+   "n_real_among_naive": 38,
+   "n_fluct": 143,
+   "n_engine": 38,
+   "primary_label": "NOT CONFIRMED",
+   "H2_label": "NOT CONFIRMED",
+   "naive_alarms_per_season": 45.2,
+   "naive_false_alarms_per_season": 22.0,
+   "fluct_recovered_per_season": 18.5,
+   "fluct_persisted_per_season": 17.2,
+   "vanish_rate": {
+    "real decline": 0.174,
+    "fluctuation": 0.206,
+    "no alarm": 0.127
+   }
+  },
+  "offseason": {
+   "K": 436.0,
+   "n_scored": 790,
+   "n_vanished": 147,
+   "persist_real_among_naive": 0.485,
+   "persist_fluct": 0.487,
+   "precision_engine": 0.485,
+   "precision_naive": 0.486,
+   "recall_engine": 0.167,
+   "recall_naive": 0.301,
+   "H1_diff": -0.003,
+   "H2_diff": -0.001,
+   "H1_ci": [
+    -0.152,
+    0.151
+   ],
+   "H2_ci": [
+    -0.07,
+    0.069
+   ],
+   "n_real_among_naive": 97,
+   "n_fluct": 78,
+   "n_engine": 97,
+   "primary_label": "NOT CONFIRMED",
+   "naive_alarms_per_season": 43.8,
+   "naive_false_alarms_per_season": 22.5,
+   "fluct_recovered_per_season": 10.0,
+   "fluct_persisted_per_season": 9.5,
+   "vanish_rate": {
+    "real decline": 0.185,
+    "fluctuation": 0.188,
+    "no alarm": 0.148
+   }
+  }
+ },
+ "h_chase": {
+  "label": "Chase%",
+  "role": "batter",
+  "T": 3.0,
+  "in_season": {
+   "K": 765.0,
+   "n_scored": 652,
+   "n_vanished": 139,
+   "persist_real_among_naive": 0.576,
+   "persist_fluct": 0.527,
+   "precision_engine": 0.576,
+   "precision_naive": 0.545,
+   "recall_engine": 0.153,
+   "recall_naive": 0.386,
+   "H1_diff": 0.048,
+   "H2_diff": 0.03,
+   "H1_ci": [
+    -0.096,
+    0.198
+   ],
+   "H2_ci": [
+    -0.061,
+    0.125
+   ],
+   "n_real_among_naive": 66,
+   "n_fluct": 110,
+   "n_engine": 66,
+   "primary_label": "NOT CONFIRMED",
+   "H2_label": "NOT CONFIRMED",
+   "naive_alarms_per_season": 44.0,
+   "naive_false_alarms_per_season": 20.0,
+   "fluct_recovered_per_season": 13.0,
+   "fluct_persisted_per_season": 14.5,
+   "vanish_rate": {
+    "real decline": 0.214,
+    "fluctuation": 0.214,
+    "no alarm": 0.16
+   }
+  },
+  "offseason": {
+   "K": 658.0,
+   "n_scored": 589,
+   "n_vanished": 116,
+   "persist_real_among_naive": 0.562,
+   "persist_fluct": 0.455,
+   "precision_engine": 0.562,
+   "precision_naive": 0.5,
+   "recall_engine": 0.147,
+   "recall_naive": 0.31,
+   "H1_diff": 0.108,
+   "H2_diff": 0.062,
+   "H1_ci": [
+    -0.044,
+    0.261
+   ],
+   "H2_ci": [
+    -0.025,
+    0.153
+   ],
+   "n_real_among_naive": 64,
+   "n_fluct": 88,
+   "n_engine": 64,
+   "primary_label": "NOT CONFIRMED",
+   "naive_alarms_per_season": 38.0,
+   "naive_false_alarms_per_season": 19.0,
+   "fluct_recovered_per_season": 12.0,
+   "fluct_persisted_per_season": 10.0,
+   "vanish_rate": {
+    "real decline": 0.111,
+    "fluctuation": 0.129,
+    "no alarm": 0.179
+   }
+  }
+ },
+ "h_k": {
+  "label": "K%",
+  "role": "batter",
+  "T": 3.0,
+  "in_season": {
+   "K": 683.0,
+   "n_scored": 791,
+   "n_vanished": 154,
+   "persist_real_among_naive": 0.889,
+   "persist_fluct": 0.483,
+   "precision_engine": 0.889,
+   "precision_naive": 0.521,
+   "recall_engine": 0.051,
+   "recall_naive": 0.32,
+   "H1_diff": 0.406,
+   "H2_diff": 0.368,
+   "H1_ci": [
+    0.215,
+    0.554
+   ],
+   "H2_ci": [
+    0.194,
+    0.507
+   ],
+   "n_real_among_naive": 18,
+   "n_fluct": 176,
+   "n_engine": 18,
+   "primary_label": "NOT TESTABLE (a group has fewer than 20 players)",
+   "H2_label": "CONFIRMED",
+   "naive_alarms_per_season": 48.5,
+   "naive_false_alarms_per_season": 23.2,
+   "fluct_recovered_per_season": 22.8,
+   "fluct_persisted_per_season": 21.2,
+   "vanish_rate": {
+    "real decline": 0.143,
+    "fluctuation": 0.235,
+    "no alarm": 0.14
+   }
+  },
+  "offseason": {
+   "K": 404.0,
+   "n_scored": 715,
+   "n_vanished": 132,
+   "persist_real_among_naive": 0.523,
+   "persist_fluct": 0.427,
+   "precision_engine": 0.523,
+   "precision_naive": 0.448,
+   "recall_engine": 0.087,
+   "recall_naive": 0.33,
+   "H1_diff": 0.096,
+   "H2_diff": 0.074,
+   "H1_ci": [
+    -0.075,
+    0.26
+   ],
+   "H2_ci": [
+    -0.057,
+    0.204
+   ],
+   "n_real_among_naive": 44,
+   "n_fluct": 150,
+   "n_engine": 44,
+   "primary_label": "NOT CONFIRMED",
+   "naive_alarms_per_season": 48.5,
+   "naive_false_alarms_per_season": 26.8,
+   "fluct_recovered_per_season": 21.5,
+   "fluct_persisted_per_season": 16.0,
+   "vanish_rate": {
+    "real decline": 0.254,
+    "fluctuation": 0.189,
+    "no alarm": 0.136
+   }
+  }
+ },
+ "h_xwoba": {
+  "label": "xwOBA",
+  "role": "batter",
+  "T": 0.025,
+  "in_season": {
+   "K": 994.0,
+   "n_scored": 791,
+   "n_vanished": 154,
+   "persist_real_among_naive": 0.0,
+   "persist_fluct": 0.414,
+   "precision_engine": 0.0,
+   "precision_naive": 0.412,
+   "recall_engine": 0.0,
+   "recall_naive": 0.267,
+   "H1_diff": -0.414,
+   "H2_diff": -0.412,
+   "H1_ci": [
+    -0.484,
+    -0.345
+   ],
+   "H2_ci": [
+    -0.481,
+    -0.343
+   ],
+   "n_real_among_naive": 1,
+   "n_fluct": 198,
+   "n_engine": 1,
+   "primary_label": "NOT TESTABLE (a group has fewer than 20 players)",
+   "H2_label": "NOT CONFIRMED",
+   "naive_alarms_per_season": 49.8,
+   "naive_false_alarms_per_season": 29.2,
+   "fluct_recovered_per_season": 29.0,
+   "fluct_persisted_per_season": 20.5,
+   "vanish_rate": {
+    "real decline": 0.5,
+    "fluctuation": 0.272,
+    "no alarm": 0.118
+   }
+  },
+  "offseason": {
+   "K": 2105.0,
+   "n_scored": 715,
+   "n_vanished": 132,
+   "persist_real_among_naive": null,
+   "persist_fluct": 0.468,
+   "precision_engine": null,
+   "precision_naive": 0.468,
+   "recall_engine": 0.0,
+   "recall_naive": 0.295,
+   "H1_diff": null,
+   "H2_diff": null,
+   "H1_ci": [
+    null,
+    null
+   ],
+   "H2_ci": [
+    null,
+    null
+   ],
+   "n_real_among_naive": 0,
+   "n_fluct": 201,
+   "n_engine": 0,
+   "primary_label": "NOT TESTABLE (a group has fewer than 20 players)",
+   "naive_alarms_per_season": 50.2,
+   "naive_false_alarms_per_season": 26.8,
+   "fluct_recovered_per_season": 26.8,
+   "fluct_persisted_per_season": 23.5,
+   "vanish_rate": {
+    "real decline": null,
+    "fluctuation": 0.186,
+    "no alarm": 0.143
+   }
+  }
+ }
+}
